@@ -2,9 +2,9 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 34290,
+      "vecesVista": 34291,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-11-30T15:40:28.047Z",
+      "ultimaVez": "2026-11-30T16:00:27.079Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 7072,
+      "vecesVista": 7073,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-11-30T15:40:28.047Z",
+      "ultimaVez": "2026-11-30T16:00:27.079Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -156,9 +156,9 @@
     },
     "Equipos Interdisciplinarios / Orientación": {
       "calce": "no interesa",
-      "vecesVista": 277,
+      "vecesVista": 278,
       "primeraVez": "2026-09-04T17:00:36.807Z",
-      "ultimaVez": "2026-11-30T15:40:28.047Z",
+      "ultimaVez": "2026-11-30T16:00:27.079Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Social": {
@@ -261,9 +261,9 @@
     },
     "Informática Educativa .Informática Para Iii Y Iv Ciclos": {
       "calce": "excluida",
-      "vecesVista": 1099,
+      "vecesVista": 1100,
       "primeraVez": "2026-09-08T14:00:49.921Z",
-      "ultimaVez": "2026-11-30T15:40:28.047Z",
+      "ultimaVez": "2026-11-30T16:00:27.079Z",
       "avisadaComoNueva": false
     },
     "Informática En Programación": {
@@ -597,16 +597,16 @@
     },
     "Informática En Redes De Computadoras": {
       "calce": "exacta",
-      "vecesVista": 115,
+      "vecesVista": 116,
       "primeraVez": "2026-10-07T19:41:10.043Z",
-      "ultimaVez": "2026-11-30T15:40:28.047Z",
+      "ultimaVez": "2026-11-30T16:00:27.079Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Psicología": {
       "calce": "no interesa",
-      "vecesVista": 207,
+      "vecesVista": 208,
       "primeraVez": "2026-10-12T13:00:37.734Z",
-      "ultimaVez": "2026-11-30T15:40:28.047Z",
+      "ultimaVez": "2026-11-30T16:00:27.079Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Deficiencias Visuales": {
@@ -695,9 +695,9 @@
     },
     "Refrigeración Y Aire Acondicionado": {
       "calce": "no interesa",
-      "vecesVista": 962,
+      "vecesVista": 963,
       "primeraVez": "2026-11-16T13:00:41.966Z",
-      "ultimaVez": "2026-11-30T15:40:28.047Z",
+      "ultimaVez": "2026-11-30T16:00:27.079Z",
       "avisadaComoNueva": true
     },
     "Labores Básicas De Mantenimiento": {
@@ -709,11 +709,11 @@
     },
     "Enseñanza Especial . Atención Temprana": {
       "calce": "no interesa",
-      "vecesVista": 152,
+      "vecesVista": 153,
       "primeraVez": "2026-11-27T19:00:26.789Z",
-      "ultimaVez": "2026-11-30T15:40:28.047Z",
+      "ultimaVez": "2026-11-30T16:00:27.079Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-11-30T15:40:28.047Z"
+  "actualizado": "2026-11-30T16:00:27.079Z"
 }
