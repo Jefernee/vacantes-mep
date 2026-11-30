@@ -1,10 +1,11 @@
 {
-  "generado": "2026-11-30T14:20:35.818Z",
-  "totalPais": 7,
+  "generado": "2026-11-30T14:40:30.674Z",
+  "totalPais": 8,
   "calzanVT6": 1,
   "advertencias": [],
   "especialidadesVistas": [
     "Enseñanza Especial . Atención Temprana",
+    "Equipos Interdisciplinarios / Orientación",
     "Equipos Interdisciplinarios / Psicología",
     "Informática Educativa .Informática Para Iii Y Iv Ciclos",
     "Informática En Redes De Computadoras",
@@ -35,6 +36,16 @@
       "lecciones": "0",
       "rige": "04/01/2027",
       "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1566338",
+      "regional": "Direc. Regional Educacion De Sarapiqui",
+      "clasePuesto": "Profesional De Servicio Civil 1 B (G.De E.)",
+      "especialidad": "Equipos Interdisciplinarios / Orientación",
+      "institucion": "San Jose Rio Sucio(Pto.Viejo)",
+      "lecciones": "0",
+      "rige": "04/01/2027",
+      "vence": "31/07/2031"
     },
     {
       "vacante": "1566191",
