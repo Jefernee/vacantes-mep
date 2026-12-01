@@ -2,9 +2,9 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 34339,
+      "vecesVista": 34340,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-01T15:20:31.130Z",
+      "ultimaVez": "2026-12-01T15:40:28.668Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
@@ -16,9 +16,9 @@
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 5584,
+      "vecesVista": 5586,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-01T15:20:31.130Z",
+      "ultimaVez": "2026-12-01T15:40:28.668Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 7130,
+      "vecesVista": 7132,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-01T15:20:31.130Z",
+      "ultimaVez": "2026-12-01T15:40:28.668Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -135,9 +135,9 @@
     },
     "Contabilidad": {
       "calce": "no interesa",
-      "vecesVista": 812,
+      "vecesVista": 813,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-01T15:20:31.130Z",
+      "ultimaVez": "2026-12-01T15:40:28.668Z",
       "avisadaComoNueva": true
     },
     "Informática En Desarrollo Del Software": {
@@ -156,9 +156,9 @@
     },
     "Equipos Interdisciplinarios / Orientación": {
       "calce": "no interesa",
-      "vecesVista": 329,
+      "vecesVista": 330,
       "primeraVez": "2026-09-04T17:00:36.807Z",
-      "ultimaVez": "2026-12-01T15:20:31.130Z",
+      "ultimaVez": "2026-12-01T15:40:28.668Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Social": {
@@ -499,9 +499,9 @@
     },
     "Teatro": {
       "calce": "no interesa",
-      "vecesVista": 63,
+      "vecesVista": 64,
       "primeraVez": "2026-09-24T22:00:44.178Z",
-      "ultimaVez": "2026-12-01T15:20:31.130Z",
+      "ultimaVez": "2026-12-01T15:40:28.668Z",
       "avisadaComoNueva": true
     },
     "Educación De Adultos": {
@@ -695,9 +695,9 @@
     },
     "Refrigeración Y Aire Acondicionado": {
       "calce": "no interesa",
-      "vecesVista": 1014,
+      "vecesVista": 1015,
       "primeraVez": "2026-11-16T13:00:41.966Z",
-      "ultimaVez": "2026-12-01T15:20:31.130Z",
+      "ultimaVez": "2026-12-01T15:40:28.668Z",
       "avisadaComoNueva": true
     },
     "Labores Básicas De Mantenimiento": {
@@ -716,11 +716,11 @@
     },
     "Danza/Danza": {
       "calce": "no interesa",
-      "vecesVista": 6,
+      "vecesVista": 7,
       "primeraVez": "2026-12-01T14:00:28.301Z",
-      "ultimaVez": "2026-12-01T15:20:31.130Z",
+      "ultimaVez": "2026-12-01T15:40:28.668Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-01T15:20:31.130Z"
+  "actualizado": "2026-12-01T15:40:28.668Z"
 }
