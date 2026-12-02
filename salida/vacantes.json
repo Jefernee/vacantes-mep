@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-02T14:25:56.771Z",
-  "totalPais": 41,
+  "generado": "2026-12-02T14:40:44.969Z",
+  "totalPais": 40,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -9,7 +9,6 @@
     "Diseño De Productos Industriales Textiles",
     "Educación Para El Hogar",
     "Enseñanza Especial . Problemas De Aprendizaje",
-    "Equipos Interdisciplinarios / Orientación",
     "Estudios Sociales/Educación Cívica",
     "Filosofía",
     "Francés",
@@ -25,16 +24,6 @@
   ],
   "interesantes": [],
   "todas": [
-    {
-      "vacante": "1566338",
-      "regional": "Direc. Regional Educacion De Sarapiqui",
-      "clasePuesto": "Profesional De Servicio Civil 1 B (G.De E.)",
-      "especialidad": "Equipos Interdisciplinarios / Orientación",
-      "institucion": "San Jose Rio Sucio(Pto.Viejo)",
-      "lecciones": "0",
-      "rige": "04/01/2027",
-      "vence": "31/07/2031"
-    },
     {
       "vacante": "1564237",
       "regional": "Direc. Regional Educacion Cartago",
@@ -56,21 +45,31 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1566447",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Carolina Belleli (San Rafael)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
       "vacante": "1566444",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
       "especialidad": "Sin Especialidad T-Ii",
       "institucion": "Rescate De Ujarraz (Santiago)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1567050",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Sixto Cordero M. (Quebradilla)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2027"
+    },
+    {
+      "vacante": "1566447",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Carolina Belleli (San Rafael)",
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
@@ -84,16 +83,6 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1567050",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Sixto Cordero M. (Quebradilla)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/07/2027"
     },
     {
       "vacante": "1564228",
@@ -256,16 +245,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1565567",
-      "regional": "Direc. Regional Educacion Peninsular",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Cindea Jicaral",
-      "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1566018",
       "regional": "Direc. Regional Educacion Peninsular",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -292,6 +271,16 @@
       "especialidad": "Filosofía",
       "institucion": "Cindea Paquera",
       "lecciones": "2",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1565567",
+      "regional": "Direc. Regional Educacion Peninsular",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Filosofía",
+      "institucion": "Cindea Jicaral",
+      "lecciones": "4",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -366,16 +355,6 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1566321",
-      "regional": "Direc. Regional Educacion San Carlos",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Educación Para El Hogar",
-      "institucion": "Ctp Pital",
-      "lecciones": "24",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1566319",
       "regional": "Direc. Regional Educacion San Carlos",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -392,6 +371,16 @@
       "especialidad": "Producción Agrícola Y Pecuaria",
       "institucion": "Ctp De Platanar",
       "lecciones": "16",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1566321",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Ctp Pital",
+      "lecciones": "24",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
