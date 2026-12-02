@@ -1,11 +1,12 @@
 {
-  "generado": "2026-12-02T14:03:34.915Z",
-  "totalPais": 39,
+  "generado": "2026-12-02T14:25:56.771Z",
+  "totalPais": 41,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
     "Artes Industriales",
     "Contabilidad",
+    "Diseño De Productos Industriales Textiles",
     "Educación Para El Hogar",
     "Enseñanza Especial . Problemas De Aprendizaje",
     "Equipos Interdisciplinarios / Orientación",
@@ -13,6 +14,7 @@
     "Filosofía",
     "Francés",
     "Inglés",
+    "Labores Varias De Oficina",
     "Música/Flauta Traversa",
     "Producción Agrícola Y Pecuaria",
     "Refrigeración Y Aire Acondicionado",
@@ -54,14 +56,24 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1567050",
+      "vacante": "1566447",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Sixto Cordero M. (Quebradilla)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Carolina Belleli (San Rafael)",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/07/2027"
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1566444",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Rescate De Ujarraz (Santiago)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
     },
     {
       "vacante": "1566448",
@@ -74,14 +86,14 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1566447",
+      "vacante": "1567050",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Carolina Belleli (San Rafael)",
+      "especialidad": "Religión",
+      "institucion": "Sixto Cordero M. (Quebradilla)",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/01/2032"
+      "vence": "31/07/2027"
     },
     {
       "vacante": "1564228",
@@ -102,16 +114,6 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2028"
-    },
-    {
-      "vacante": "1566444",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Rescate De Ujarraz (Santiago)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
     },
     {
       "vacante": "1564895",
@@ -150,6 +152,26 @@
       "especialidad": "Estudios Sociales/Educación Cívica",
       "institucion": "Colegio Nocturno De La Julieta",
       "lecciones": "15",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1567070",
+      "regional": "Direc. Regional Educacion Desamparados",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Diseño De Productos Industriales Textiles",
+      "institucion": "C.T.P. Mons.Victor Ml.Sanabria",
+      "lecciones": "20",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1567075",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
+      "especialidad": "Labores Varias De Oficina",
+      "institucion": "C.T.P. De Guacimo",
+      "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -344,6 +366,16 @@
       "vence": "31/01/2032"
     },
     {
+      "vacante": "1566321",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Ctp Pital",
+      "lecciones": "24",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1566319",
       "regional": "Direc. Regional Educacion San Carlos",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -360,16 +392,6 @@
       "especialidad": "Producción Agrícola Y Pecuaria",
       "institucion": "Ctp De Platanar",
       "lecciones": "16",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1566321",
-      "regional": "Direc. Regional Educacion San Carlos",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Educación Para El Hogar",
-      "institucion": "Ctp Pital",
-      "lecciones": "24",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
