@@ -1,12 +1,11 @@
 {
-  "generado": "2026-12-02T16:40:42.596Z",
+  "generado": "2026-12-02T17:00:46.673Z",
   "totalPais": 48,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
     "Artes Industriales",
     "Artes Plásticas/Artes Plásticas",
-    "Contabilidad",
     "Diseño De Productos Industriales Textiles",
     "Educación Para El Hogar",
     "Ejecutivo Comercial Y De Servicio Al Cliente",
@@ -68,16 +67,6 @@
       "vence": "31/07/2027"
     },
     {
-      "vacante": "1564228",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Carlos J.Peralta Echeverria",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
       "vacante": "1566448",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -88,11 +77,11 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1566444",
+      "vacante": "1564228",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
       "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Rescate De Ujarraz (Santiago)",
+      "institucion": "Carlos J.Peralta Echeverria",
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
@@ -106,6 +95,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2028"
+    },
+    {
+      "vacante": "1566444",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Rescate De Ujarraz (Santiago)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
     },
     {
       "vacante": "1564895",
@@ -168,6 +167,16 @@
       "vence": "31/01/2029"
     },
     {
+      "vacante": "1554787",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Campo Cuatro (Cariari)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
+    },
+    {
       "vacante": "1567075",
       "regional": "Direc. Regional Educacion Guapiles",
       "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
@@ -186,6 +195,16 @@
       "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1567105",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Fidel Chaves Murillo",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2032"
     },
     {
       "vacante": "1567207",
@@ -218,16 +237,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1567105",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Fidel Chaves Murillo",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/07/2032"
-    },
-    {
       "vacante": "1566420",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -248,22 +257,22 @@
       "vence": "30/11/2027"
     },
     {
-      "vacante": "1566990",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Artes Industriales",
-      "institucion": "Liceo Ing Manuel Benavides R.",
-      "lecciones": "42",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1567013",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Reparación De Los Sistemas De Vehículos Livianos",
       "institucion": "Ctp Santo Domingo",
       "lecciones": "20",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1566990",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Artes Industriales",
+      "institucion": "Liceo Ing Manuel Benavides R.",
+      "lecciones": "42",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -306,16 +315,6 @@
       "lecciones": "0",
       "rige": "25/01/2027",
       "vence": "23/07/2027"
-    },
-    {
-      "vacante": "1564677",
-      "regional": "Direc. Regional Educacion Occidente",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Contabilidad",
-      "institucion": "C.T.P Santo Cristo De Esquipulas",
-      "lecciones": "32",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     },
     {
       "vacante": "1565567",
@@ -428,6 +427,16 @@
       "vence": "31/01/2032"
     },
     {
+      "vacante": "1566321",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Ctp Pital",
+      "lecciones": "24",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1566319",
       "regional": "Direc. Regional Educacion San Carlos",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -444,16 +453,6 @@
       "especialidad": "Producción Agrícola Y Pecuaria",
       "institucion": "Ctp De Platanar",
       "lecciones": "16",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1566321",
-      "regional": "Direc. Regional Educacion San Carlos",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Educación Para El Hogar",
-      "institucion": "Ctp Pital",
-      "lecciones": "24",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
