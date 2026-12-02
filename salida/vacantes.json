@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-02T14:40:44.969Z",
-  "totalPais": 40,
+  "generado": "2026-12-02T15:00:38.373Z",
+  "totalPais": 43,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -9,6 +9,7 @@
     "Diseño De Productos Industriales Textiles",
     "Educación Para El Hogar",
     "Enseñanza Especial . Problemas De Aprendizaje",
+    "Equipos Interdisciplinarios / Orientación",
     "Estudios Sociales/Educación Cívica",
     "Filosofía",
     "Francés",
@@ -45,16 +46,6 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1566444",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Rescate De Ujarraz (Santiago)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
       "vacante": "1567050",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -65,11 +56,11 @@
       "vence": "31/07/2027"
     },
     {
-      "vacante": "1566447",
+      "vacante": "1566444",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
       "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Carolina Belleli (San Rafael)",
+      "institucion": "Rescate De Ujarraz (Santiago)",
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
@@ -103,6 +94,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2028"
+    },
+    {
+      "vacante": "1566447",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Carolina Belleli (San Rafael)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
     },
     {
       "vacante": "1564895",
@@ -155,6 +156,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1567103",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Auxiliar Administrativo",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Cindea San Antonio Del Humo",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2029"
+    },
+    {
       "vacante": "1567075",
       "regional": "Direc. Regional Educacion Guapiles",
       "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
@@ -173,6 +184,16 @@
       "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1567105",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Fidel Chaves Murillo",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2032"
     },
     {
       "vacante": "1566985",
@@ -195,22 +216,22 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1566990",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Artes Industriales",
-      "institucion": "Liceo Ing Manuel Benavides R.",
-      "lecciones": "42",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1567013",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Reparación De Los Sistemas De Vehículos Livianos",
       "institucion": "Ctp Santo Domingo",
       "lecciones": "20",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1566990",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Artes Industriales",
+      "institucion": "Liceo Ing Manuel Benavides R.",
+      "lecciones": "42",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -235,12 +256,32 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1565438",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Profesional De Servicio Civil 1 B (G.De E.)",
+      "especialidad": "Equipos Interdisciplinarios / Orientación",
+      "institucion": "Salustio Camacho M. (Palmira)",
+      "lecciones": "0",
+      "rige": "25/01/2027",
+      "vence": "23/07/2027"
+    },
+    {
       "vacante": "1564677",
       "regional": "Direc. Regional Educacion Occidente",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Contabilidad",
       "institucion": "C.T.P Santo Cristo De Esquipulas",
       "lecciones": "32",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1565567",
+      "regional": "Direc. Regional Educacion Peninsular",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Filosofía",
+      "institucion": "Cindea Jicaral",
+      "lecciones": "4",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -271,16 +312,6 @@
       "especialidad": "Filosofía",
       "institucion": "Cindea Paquera",
       "lecciones": "2",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1565567",
-      "regional": "Direc. Regional Educacion Peninsular",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Cindea Jicaral",
-      "lecciones": "4",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -355,6 +386,16 @@
       "vence": "31/01/2032"
     },
     {
+      "vacante": "1566321",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Ctp Pital",
+      "lecciones": "24",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1566319",
       "regional": "Direc. Regional Educacion San Carlos",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -371,16 +412,6 @@
       "especialidad": "Producción Agrícola Y Pecuaria",
       "institucion": "Ctp De Platanar",
       "lecciones": "16",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1566321",
-      "regional": "Direc. Regional Educacion San Carlos",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Educación Para El Hogar",
-      "institucion": "Ctp Pital",
-      "lecciones": "24",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
