@@ -1,15 +1,20 @@
 {
-  "generado": "2026-12-02T12:40:36.953Z",
-  "totalPais": 10,
+  "generado": "2026-12-02T13:00:30.799Z",
+  "totalPais": 18,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
+    "Artes Industriales",
     "Contabilidad",
     "Danza/Danza",
+    "Educación Para El Hogar",
+    "Enseñanza Especial . Problemas De Aprendizaje",
     "Equipos Interdisciplinarios / Orientación",
     "Inglés",
+    "Producción Agrícola Y Pecuaria",
     "Refrigeración Y Aire Acondicionado",
     "Religión",
+    "Sin Especialidad T-I",
     "Sin Especialidad T-Ii",
     "Teatro"
   ],
@@ -24,16 +29,6 @@
       "lecciones": "0",
       "rige": "04/01/2027",
       "vence": "31/07/2031"
-    },
-    {
-      "vacante": "1555111",
-      "regional": "Direc. Regional Educacion Coto",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Central San Jose (Golfito)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     },
     {
       "vacante": "1560828",
@@ -76,6 +71,46 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1566180",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Especial (G.De E.)",
+      "especialidad": "Enseñanza Especial . Problemas De Aprendizaje",
+      "institucion": "Esc. Fidel Chaves",
+      "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1566985",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "San Jose (San Josecito)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1566990",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Artes Industriales",
+      "institucion": "Liceo Ing Manuel Benavides R.",
+      "lecciones": "42",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1566935",
+      "regional": "Direc. Regional Educacion Limon",
+      "clasePuesto": "Auxiliar De Vigilancia De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "Penshurt (Limon)",
+      "lecciones": "0",
+      "rige": "07/12/2026",
+      "vence": "22/02/2027"
+    },
+    {
       "vacante": "1554894",
       "regional": "Direc. Regional Educacion Nicoya",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -102,6 +137,56 @@
       "especialidad": "Contabilidad",
       "institucion": "C.T.P Santo Cristo De Esquipulas",
       "lecciones": "32",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1566317",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Asistente De Servicios De Educacion Especial",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Ens Esp Amanda Alvarez De Ugal",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2031"
+    },
+    {
+      "vacante": "1565905",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza Unidocente (I Y Ii Ciclos)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "San Jose La Montaña(C.Quesada)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1566321",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Ctp Pital",
+      "lecciones": "24",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1566319",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Liceo Santa Rita",
+      "lecciones": "36",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1565850",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Producción Agrícola Y Pecuaria",
+      "institucion": "Ctp De Platanar",
+      "lecciones": "16",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
