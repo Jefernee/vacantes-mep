@@ -2,30 +2,30 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 34576,
+      "vecesVista": 34595,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 21716,
+      "vecesVista": 21720,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 5708,
+      "vecesVista": 5711,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4127,
+      "vecesVista": 4129,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -44,16 +44,16 @@
     },
     "Educación Para El Hogar": {
       "calce": "no interesa",
-      "vecesVista": 1875,
+      "vecesVista": 1877,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Artes Plásticas/Artes Plásticas": {
       "calce": "no interesa",
-      "vecesVista": 1075,
+      "vecesVista": 1076,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Educación Física": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 7246,
+      "vecesVista": 7248,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -107,9 +107,9 @@
     },
     "Estudios Sociales/Educación Cívica": {
       "calce": "no interesa",
-      "vecesVista": 2834,
+      "vecesVista": 2836,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Trastornos Emocionales Y De Conducta": {
@@ -149,16 +149,16 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 1739,
+      "vecesVista": 1742,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
       "calce": "no interesa",
-      "vecesVista": 386,
+      "vecesVista": 387,
       "primeraVez": "2026-09-04T17:00:36.807Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Social": {
@@ -170,9 +170,9 @@
     },
     "Francés": {
       "calce": "no interesa",
-      "vecesVista": 1614,
+      "vecesVista": 1615,
       "primeraVez": "2026-09-04T18:00:41.540Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Turismo Rural": {
@@ -198,9 +198,9 @@
     },
     "Enseñanza Especial . Problemas De Aprendizaje": {
       "calce": "no interesa",
-      "vecesVista": 1601,
+      "vecesVista": 1602,
       "primeraVez": "2026-09-07T15:00:49.803Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Música/Instrumento De Percusión": {
@@ -303,16 +303,16 @@
     },
     "Ejecutivo Comercial Y De Servicio Al Cliente": {
       "calce": "no interesa",
-      "vecesVista": 268,
+      "vecesVista": 269,
       "primeraVez": "2026-09-09T17:51:25.439Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Producción Agrícola Y Pecuaria": {
       "calce": "no interesa",
-      "vecesVista": 297,
+      "vecesVista": 299,
       "primeraVez": "2026-09-10T17:00:38.825Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Administración Y Operación Aduanera": {
@@ -345,9 +345,9 @@
     },
     "Diseño De Productos Industriales Textiles": {
       "calce": "no interesa",
-      "vecesVista": 120,
+      "vecesVista": 121,
       "primeraVez": "2026-09-14T13:00:44.125Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Construcción Civil": {
@@ -366,9 +366,9 @@
     },
     "Artes Industriales": {
       "calce": "no interesa",
-      "vecesVista": 851,
+      "vecesVista": 852,
       "primeraVez": "2026-09-14T13:00:44.125Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Rehabilitación / Ocupacional": {
@@ -492,9 +492,9 @@
     },
     "Música/Flauta Traversa": {
       "calce": "no interesa",
-      "vecesVista": 68,
+      "vecesVista": 69,
       "primeraVez": "2026-09-24T21:00:50.909Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Teatro": {
@@ -590,9 +590,9 @@
     },
     "Reparación De Los Sistemas De Vehículos Livianos": {
       "calce": "no interesa",
-      "vecesVista": 62,
+      "vecesVista": 63,
       "primeraVez": "2026-10-07T19:03:47.872Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Informática En Redes De Computadoras": {
@@ -695,9 +695,9 @@
     },
     "Refrigeración Y Aire Acondicionado": {
       "calce": "no interesa",
-      "vecesVista": 1072,
+      "vecesVista": 1073,
       "primeraVez": "2026-11-16T13:00:41.966Z",
-      "ultimaVez": "2026-12-02T17:20:32.637Z",
+      "ultimaVez": "2026-12-02T17:40:36.845Z",
       "avisadaComoNueva": true
     },
     "Labores Básicas De Mantenimiento": {
@@ -722,5 +722,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-02T17:20:32.637Z"
+  "actualizado": "2026-12-02T17:40:36.845Z"
 }
