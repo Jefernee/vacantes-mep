@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-02T20:40:42.385Z",
-  "totalPais": 52,
+  "generado": "2026-12-02T21:00:38.514Z",
+  "totalPais": 53,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -26,6 +26,16 @@
   "interesantes": [],
   "todas": [
     {
+      "vacante": "1567448",
+      "regional": "Direc. Regional Educacion De Sarapiqui",
+      "clasePuesto": "Profesor De Enseñanza Unidocente (I Y Ii Ciclos)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Finca Siete (Horquetas)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
       "vacante": "1564237",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Orientador 3",
@@ -46,14 +56,14 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1567050",
+      "vacante": "1566447",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Sixto Cordero M. (Quebradilla)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Carolina Belleli (San Rafael)",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/07/2027"
+      "vence": "31/01/2032"
     },
     {
       "vacante": "1566444",
@@ -66,14 +76,14 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1566447",
+      "vacante": "1567050",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Carolina Belleli (San Rafael)",
+      "especialidad": "Religión",
+      "institucion": "Sixto Cordero M. (Quebradilla)",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/01/2032"
+      "vence": "31/07/2027"
     },
     {
       "vacante": "1564228",
@@ -226,16 +236,6 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1566985",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "San Jose (San Josecito)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1567235",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -264,6 +264,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2032"
+    },
+    {
+      "vacante": "1566985",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "San Jose (San Josecito)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1567465",
@@ -356,16 +366,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1565567",
-      "regional": "Direc. Regional Educacion Peninsular",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Cindea Jicaral",
-      "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1566018",
       "regional": "Direc. Regional Educacion Peninsular",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -392,6 +392,16 @@
       "especialidad": "Filosofía",
       "institucion": "Cindea Paquera",
       "lecciones": "2",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1565567",
+      "regional": "Direc. Regional Educacion Peninsular",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Filosofía",
+      "institucion": "Cindea Jicaral",
+      "lecciones": "4",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
