@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-03T03:21:19.138Z",
+  "generado": "2026-12-03T03:40:42.128Z",
   "totalPais": 54,
   "calzanVT6": 0,
   "advertencias": [],
@@ -66,14 +66,24 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1566448",
+      "vacante": "1567050",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Sixto Cordero M. (Quebradilla)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2027"
+    },
+    {
+      "vacante": "1564228",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
       "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Calle Mesen (San Diego)",
+      "institucion": "Carlos J.Peralta Echeverria",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/01/2028"
+      "vence": "31/01/2032"
     },
     {
       "vacante": "1566444",
@@ -86,14 +96,14 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1567050",
+      "vacante": "1566448",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Sixto Cordero M. (Quebradilla)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Calle Mesen (San Diego)",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/07/2027"
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1564926",
@@ -104,16 +114,6 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2028"
-    },
-    {
-      "vacante": "1564228",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Carlos J.Peralta Echeverria",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
     },
     {
       "vacante": "1564895",
@@ -246,16 +246,6 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1566985",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "San Jose (San Josecito)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1567235",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -266,14 +256,14 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1567105",
+      "vacante": "1566985",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
       "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Fidel Chaves Murillo",
+      "institucion": "San Jose (San Josecito)",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/07/2032"
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1567207",
@@ -284,6 +274,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1567105",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Fidel Chaves Murillo",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2032"
     },
     {
       "vacante": "1567465",
