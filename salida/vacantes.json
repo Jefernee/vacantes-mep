@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-03T15:01:14.014Z",
-  "totalPais": 35,
+  "generado": "2026-12-03T15:20:50.794Z",
+  "totalPais": 36,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -100,6 +100,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "23/03/2027"
+    },
+    {
+      "vacante": "1567765",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Profesor De Idioma Extranjero ( I Y Ii Ciclos) (G.De E.)",
+      "especialidad": "Inglés",
+      "institucion": "Campo De Aterrizaje (Cariari)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "18/03/2027"
     },
     {
       "vacante": "1567373",
