@@ -2,16 +2,16 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 35961,
+      "vecesVista": 35968,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 22132,
+      "vecesVista": 22137,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": true
     },
     "Religión": {
@@ -51,9 +51,9 @@
     },
     "Artes Plásticas/Artes Plásticas": {
       "calce": "no interesa",
-      "vecesVista": 1172,
+      "vecesVista": 1173,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": true
     },
     "Educación Física": {
@@ -65,9 +65,9 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2299,
+      "vecesVista": 2301,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": true
     },
     "Español": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 7422,
+      "vecesVista": 7424,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -128,9 +128,9 @@
     },
     "Informática Educativa. Informática Para I Y Ii Ciclos": {
       "calce": "excluida",
-      "vecesVista": 2741,
+      "vecesVista": 2742,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": false
     },
     "Contabilidad": {
@@ -149,16 +149,16 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 1959,
+      "vecesVista": 1960,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
       "calce": "no interesa",
-      "vecesVista": 479,
+      "vecesVista": 480,
       "primeraVez": "2026-09-04T17:00:36.807Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Social": {
@@ -184,9 +184,9 @@
     },
     "Ciencias": {
       "calce": "no interesa",
-      "vecesVista": 1913,
+      "vecesVista": 1914,
       "primeraVez": "2026-09-07T13:00:46.279Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Retardo Mental": {
@@ -254,9 +254,9 @@
     },
     "Química": {
       "calce": "no interesa",
-      "vecesVista": 1222,
+      "vecesVista": 1223,
       "primeraVez": "2026-09-08T14:00:49.921Z",
-      "ultimaVez": "2026-12-04T13:01:11.108Z",
+      "ultimaVez": "2026-12-04T13:20:31.406Z",
       "avisadaComoNueva": true
     },
     "Informática Educativa .Informática Para Iii Y Iv Ciclos": {
@@ -722,5 +722,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-04T13:01:11.108Z"
+  "actualizado": "2026-12-04T13:20:31.406Z"
 }
