@@ -1,25 +1,14 @@
 {
-  "generado": "2026-12-04T17:21:14.004Z",
-  "totalPais": 3,
+  "generado": "2026-12-04T17:40:28.565Z",
+  "totalPais": 2,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
     "Inglés",
-    "Química",
-    "Sin Especialidad T-I"
+    "Química"
   ],
   "interesantes": [],
   "todas": [
-    {
-      "vacante": "1567873",
-      "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Oficial De Seguridad De Servicio Civil 1",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "C.T.P. De Abangares",
-      "lecciones": "0",
-      "rige": "07/12/2026",
-      "vence": "06/06/2027"
-    },
     {
       "vacante": "1568488",
       "regional": "Direc. Regional Educacion Grande De Terraba",
