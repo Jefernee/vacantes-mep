@@ -1,9 +1,10 @@
 {
-  "generado": "2026-12-04T15:41:39.569Z",
+  "generado": "2026-12-04T16:01:54.200Z",
   "totalPais": 4,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
+    "Inglés",
     "Química",
     "Sin Especialidad T-I"
   ],
@@ -20,14 +21,14 @@
       "vence": "06/06/2027"
     },
     {
-      "vacante": "1568303",
-      "regional": "Direc. Regional Educacion Los Santos",
-      "clasePuesto": "Conserje De Centro Educativo",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "La Sabana",
-      "lecciones": "0",
-      "rige": "07/12/2026",
-      "vence": "02/02/2027"
+      "vacante": "1568488",
+      "regional": "Direc. Regional Educacion Grande De Terraba",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Inglés",
+      "institucion": "Liceo Rural Bahia Drake",
+      "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1567934",
