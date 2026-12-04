@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T00:03:36.042Z",
+  "generado": "2026-12-04T00:20:30.635Z",
   "totalPais": 27,
   "calzanVT6": 0,
   "advertencias": [],
@@ -210,22 +210,22 @@
       "vence": "31/01/2029"
     },
     {
-      "vacante": "1567221",
-      "regional": "Direc. Regional Educacion San Jose - Norte",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Matemáticas",
-      "institucion": "Liceo Mata De Platano",
-      "lecciones": "20",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1566303",
       "regional": "Direc. Regional Educacion San Jose - Norte",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Matemáticas",
       "institucion": "Col. Noct. Braulio Carrillo",
       "lecciones": "15",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1567221",
+      "regional": "Direc. Regional Educacion San Jose - Norte",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Matemáticas",
+      "institucion": "Liceo Mata De Platano",
+      "lecciones": "20",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
