@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-07T18:40:34.464Z",
-  "totalPais": 30,
+  "generado": "2026-12-07T19:00:34.748Z",
+  "totalPais": 31,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -50,6 +50,16 @@
       "lecciones": "2",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1569307",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
+      "especialidad": "Labores Varias De Oficina",
+      "institucion": "Huetar (Cariari)",
+      "lecciones": "0",
+      "rige": "09/12/2026",
+      "vence": "28/03/2027"
     },
     {
       "vacante": "1568207",
@@ -162,6 +172,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1568360",
+      "regional": "Direc. Regional Educacion Limon",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Electromecánica",
+      "institucion": "C.T.P De Limon",
+      "lecciones": "12",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1568361",
       "regional": "Direc. Regional Educacion Limon",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -178,16 +198,6 @@
       "especialidad": "Mecánica General",
       "institucion": "C.T.P De Limon",
       "lecciones": "20",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1568360",
-      "regional": "Direc. Regional Educacion Limon",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Electromecánica",
-      "institucion": "C.T.P De Limon",
-      "lecciones": "12",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
