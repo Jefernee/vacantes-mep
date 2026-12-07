@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-07T17:20:34.731Z",
-  "totalPais": 32,
+  "generado": "2026-12-07T17:42:38.412Z",
+  "totalPais": 31,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -42,22 +42,22 @@
       "vence": "31/07/2031"
     },
     {
-      "vacante": "1568447",
-      "regional": "Direc. Regional Educacion Grande De Terraba",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Matemáticas",
-      "institucion": "Colegio Santa Eduviges",
-      "lecciones": "2",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1568718",
       "regional": "Direc. Regional Educacion Grande De Terraba",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Filosofía",
       "institucion": "Liceo Finca De Alajuela",
       "lecciones": "3",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568447",
+      "regional": "Direc. Regional Educacion Grande De Terraba",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Matemáticas",
+      "institucion": "Colegio Santa Eduviges",
+      "lecciones": "2",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -80,16 +80,6 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "01/04/2027"
-    },
-    {
-      "vacante": "1568673",
-      "regional": "Direc. Regional Educacion Guapiles",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Estudios Sociales/Educación Cívica",
-      "institucion": "Liceo San Antonio",
-      "lecciones": "40",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
     },
     {
       "vacante": "1569049",
@@ -302,21 +292,11 @@
       "vence": "31/07/2031"
     },
     {
-      "vacante": "1567867",
+      "vacante": "1567860",
       "regional": "Direc. Regional Educacion San Carlos",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
       "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Finca Zeta 13 (Fortuna)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2031"
-    },
-    {
-      "vacante": "1567872",
-      "regional": "Direc. Regional Educacion San Carlos",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Finca Zeta 13 (Fortuna)",
+      "institucion": "San Francisco (Palmera)",
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
@@ -332,11 +312,21 @@
       "vence": "31/01/2031"
     },
     {
-      "vacante": "1567860",
+      "vacante": "1567867",
       "regional": "Direc. Regional Educacion San Carlos",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
       "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "San Francisco (Palmera)",
+      "institucion": "Finca Zeta 13 (Fortuna)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1567872",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Finca Zeta 13 (Fortuna)",
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
