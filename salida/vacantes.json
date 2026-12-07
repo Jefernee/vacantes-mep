@@ -1,25 +1,35 @@
 {
-  "generado": "2026-12-07T12:40:42.625Z",
-  "totalPais": 4,
+  "generado": "2026-12-07T13:00:50.478Z",
+  "totalPais": 27,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
+    "Dibujo Técnico",
+    "Electromecánica",
+    "Equipos Interdisciplinarios / Orientación",
     "Estudios Sociales/Educación Cívica",
     "Filosofía",
+    "Informática Educativa .Informática Para Iii Y Iv Ciclos",
     "Inglés",
-    "Sin Especialidad T-I"
+    "Labores Varias De Oficina",
+    "Matemáticas",
+    "Mecánica General",
+    "Religión",
+    "Reparación De Los Sistemas De Vehículos Livianos",
+    "Sin Especialidad T-I",
+    "Sin Especialidad T-Ii"
   ],
   "interesantes": [],
   "todas": [
     {
-      "vacante": "1568718",
-      "regional": "Direc. Regional Educacion Grande De Terraba",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Liceo Finca De Alajuela",
-      "lecciones": "3",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
+      "vacante": "1568628",
+      "regional": "Direc. Regional Educacion De Sarapiqui",
+      "clasePuesto": "Conserje De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "Liceo Rural La Conquista",
+      "lecciones": "0",
+      "rige": "04/01/2027",
+      "vence": "31/07/2027"
     },
     {
       "vacante": "1568488",
@@ -32,6 +42,36 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1568718",
+      "regional": "Direc. Regional Educacion Grande De Terraba",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Filosofía",
+      "institucion": "Liceo Finca De Alajuela",
+      "lecciones": "3",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568447",
+      "regional": "Direc. Regional Educacion Grande De Terraba",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Matemáticas",
+      "institucion": "Colegio Santa Eduviges",
+      "lecciones": "2",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568207",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Profesional De Servicio Civil 1 B (G.De E.)",
+      "especialidad": "Equipos Interdisciplinarios / Orientación",
+      "institucion": "Ticaban (Rita)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2030"
+    },
+    {
       "vacante": "1568673",
       "regional": "Direc. Regional Educacion Guapiles",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -42,14 +82,214 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1568698",
-      "regional": "Direc. Regional Educacion Perez Zeledon",
+      "vacante": "1568611",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Profesor De Enseñanza Unidocente (I Y Ii Ciclos)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Las Colinas",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "30/04/2027"
+    },
+    {
+      "vacante": "1568975",
+      "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Auxiliar De Vigilancia De Centro Educativo",
       "especialidad": "Sin Especialidad T-I",
-      "institucion": "Republica Mexico (Cajon)",
+      "institucion": "Liceo Rural Vara Blanca",
       "lecciones": "0",
-      "rige": "08/12/2026",
+      "rige": "07/12/2026",
+      "vence": "31/07/2031"
+    },
+    {
+      "vacante": "1568976",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Liceo Exp. Bilingue Belen",
+      "lecciones": "5",
+      "rige": "01/02/2027",
+      "vence": "10/03/2027"
+    },
+    {
+      "vacante": "1568977",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Liceo Exp. Bilingue Belen",
+      "lecciones": "38",
+      "rige": "01/02/2027",
+      "vence": "10/03/2027"
+    },
+    {
+      "vacante": "1569016",
+      "regional": "Direc. Regional Educacion Limon",
+      "clasePuesto": "Oficial De Seguridad De Servicio Civil 1",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "Siquirritos",
+      "lecciones": "0",
+      "rige": "14/12/2026",
       "vence": "31/01/2027"
+    },
+    {
+      "vacante": "1568365",
+      "regional": "Direc. Regional Educacion Limon",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Reparación De Los Sistemas De Vehículos Livianos",
+      "institucion": "C.T.P De Limon",
+      "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568361",
+      "regional": "Direc. Regional Educacion Limon",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Dibujo Técnico",
+      "institucion": "C.T.P De Limon",
+      "lecciones": "4",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568364",
+      "regional": "Direc. Regional Educacion Limon",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Mecánica General",
+      "institucion": "C.T.P De Limon",
+      "lecciones": "20",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568360",
+      "regional": "Direc. Regional Educacion Limon",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Electromecánica",
+      "institucion": "C.T.P De Limon",
+      "lecciones": "12",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568693",
+      "regional": "Direc. Regional Educacion Nicoya",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Filosofía",
+      "institucion": "Liceo De Bocas De Nosara",
+      "lecciones": "6",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568690",
+      "regional": "Direc. Regional Educacion Nicoya",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Liceo De Bocas De Nosara",
+      "lecciones": "16",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568786",
+      "regional": "Direc. Regional Educacion Nicoya",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Liceo Bocas De Nosara",
+      "lecciones": "3",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568742",
+      "regional": "Direc. Regional Educacion Nicoya",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Informática Educativa .Informática Para Iii Y Iv Ciclos",
+      "institucion": "Liceo De Bocas De Nosara",
+      "lecciones": "10",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568849",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Director De Enseñanza General Básica 3 ( I Y Ii Ciclos)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "El Rosario (Rosario)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1568367",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
+      "especialidad": "Labores Varias De Oficina",
+      "institucion": "C.T.P Zarcero",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2032"
+    },
+    {
+      "vacante": "1568510",
+      "regional": "Direc. Regional Educacion Perez Zeledon",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Inglés",
+      "institucion": "Liceo La Uvita",
+      "lecciones": "19",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568412",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Cocinero",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "Mario Salazar M (Aguas Zarcas)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2031"
+    },
+    {
+      "vacante": "1567867",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Finca Zeta 13 (Fortuna)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1567872",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Finca Zeta 13 (Fortuna)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1567860",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "San Francisco (Palmera)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1567884",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "La Fortuna (Fortuna)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
     }
   ]
 }
