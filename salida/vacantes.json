@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T15:00:42.043Z",
+  "generado": "2026-12-07T15:20:32.223Z",
   "totalPais": 32,
   "calzanVT6": 0,
   "advertencias": [],
@@ -182,16 +182,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1568360",
-      "regional": "Direc. Regional Educacion Limon",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Electromecánica",
-      "institucion": "C.T.P De Limon",
-      "lecciones": "12",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1568361",
       "regional": "Direc. Regional Educacion Limon",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -208,6 +198,16 @@
       "especialidad": "Mecánica General",
       "institucion": "C.T.P De Limon",
       "lecciones": "20",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568360",
+      "regional": "Direc. Regional Educacion Limon",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Electromecánica",
+      "institucion": "C.T.P De Limon",
+      "lecciones": "12",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
