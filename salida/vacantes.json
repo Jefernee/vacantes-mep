@@ -1,12 +1,14 @@
 {
-  "generado": "2026-12-08T13:40:32.413Z",
-  "totalPais": 25,
+  "generado": "2026-12-08T14:01:43.771Z",
+  "totalPais": 26,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
     "Educación Para El Hogar",
     "Estudios Sociales/Educación Cívica",
     "Filosofía",
+    "Gerencia Y Produccion En Cocina",
+    "Informática Educativa .Informática Para Iii Y Iv Ciclos",
     "Labores Varias De Oficina",
     "Música/Clarinete",
     "Música/Instrumento De Percusión",
@@ -89,6 +91,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1567850",
+      "regional": "Direc. Regional Educacion Cañas",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Estudios Sociales/Educación Cívica",
+      "institucion": "Liceo De Colorado",
+      "lecciones": "38",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
+    },
+    {
       "vacante": "1567904",
       "regional": "Direc. Regional Educacion Cañas",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -99,14 +111,14 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1567850",
+      "vacante": "1567856",
       "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Estudios Sociales/Educación Cívica",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
       "institucion": "Liceo De Colorado",
-      "lecciones": "38",
+      "lecciones": "3",
       "rige": "01/02/2027",
-      "vence": "31/01/2031"
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1569329",
@@ -135,16 +147,6 @@
       "especialidad": "Música/Instrumento De Percusión",
       "institucion": "Escuelas De Musica Cañas",
       "lecciones": "22",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1567856",
-      "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Educación Para El Hogar",
-      "institucion": "Liceo De Colorado",
-      "lecciones": "3",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -197,16 +199,6 @@
       "lecciones": "44",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1565658",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Cocinero",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "Ruben Dario (Santa Rosa)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/07/2031"
     },
     {
       "vacante": "1569033",
@@ -265,6 +257,26 @@
       "especialidad": "Religión",
       "institucion": "I.E.G.B. Yanuario Quesada",
       "lecciones": "4",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1569322",
+      "regional": "Direc. Regional Educacion Zona Norte-Norte",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Gerencia Y Produccion En Cocina",
+      "institucion": "C.T.P De Guatuso",
+      "lecciones": "4",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1569323",
+      "regional": "Direc. Regional Educacion Zona Norte-Norte",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Informática Educativa .Informática Para Iii Y Iv Ciclos",
+      "institucion": "C.T.P De Guatuso",
+      "lecciones": "20",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     }
