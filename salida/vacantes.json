@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T02:00:28.487Z",
+  "generado": "2026-12-08T02:20:36.965Z",
   "totalPais": 40,
   "calzanVT6": 0,
   "advertencias": [],
@@ -63,6 +63,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1567887",
+      "regional": "Direc. Regional Educacion Cañas",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Filosofía",
+      "institucion": "Liceo Maurilio Alvarado V.",
+      "lecciones": "18",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1567904",
       "regional": "Direc. Regional Educacion Cañas",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -89,16 +99,6 @@
       "especialidad": "Filosofía",
       "institucion": "Cindea La Palma",
       "lecciones": "6",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1567887",
-      "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Liceo Maurilio Alvarado V.",
-      "lecciones": "18",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -243,16 +243,6 @@
       "vence": "31/01/2027"
     },
     {
-      "vacante": "1568365",
-      "regional": "Direc. Regional Educacion Limon",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Reparación De Los Sistemas De Vehículos Livianos",
-      "institucion": "C.T.P De Limon",
-      "lecciones": "40",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1568360",
       "regional": "Direc. Regional Educacion Limon",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -283,12 +273,12 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1568786",
-      "regional": "Direc. Regional Educacion Nicoya",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Liceo Bocas De Nosara",
-      "lecciones": "3",
+      "vacante": "1568365",
+      "regional": "Direc. Regional Educacion Limon",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Reparación De Los Sistemas De Vehículos Livianos",
+      "institucion": "C.T.P De Limon",
+      "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -309,6 +299,16 @@
       "especialidad": "Religión",
       "institucion": "Liceo De Bocas De Nosara",
       "lecciones": "16",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568786",
+      "regional": "Direc. Regional Educacion Nicoya",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Liceo Bocas De Nosara",
+      "lecciones": "3",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
