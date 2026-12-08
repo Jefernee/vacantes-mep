@@ -1,15 +1,18 @@
 {
-  "generado": "2026-12-08T14:20:34.593Z",
-  "totalPais": 27,
+  "generado": "2026-12-08T14:54:51.464Z",
+  "totalPais": 33,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
     "Educación Para El Hogar",
+    "Equipos Interdisciplinarios / Orientación",
     "Estudios Sociales/Educación Cívica",
     "Filosofía",
     "Gerencia Y Produccion En Cocina",
     "Informática Educativa .Informática Para Iii Y Iv Ciclos",
+    "Inglés",
     "Labores Varias De Oficina",
+    "Matemáticas",
     "Música/Clarinete",
     "Música/Instrumento De Percusión",
     "Música/Violín",
@@ -81,6 +84,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1567904",
+      "regional": "Direc. Regional Educacion Cañas",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Filosofía",
+      "institucion": "Cindea Tilaran",
+      "lecciones": "4",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1567898",
       "regional": "Direc. Regional Educacion Cañas",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -101,12 +114,12 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1567904",
+      "vacante": "1567856",
       "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Cindea Tilaran",
-      "lecciones": "4",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Liceo De Colorado",
+      "lecciones": "3",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -141,16 +154,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1567856",
-      "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Educación Para El Hogar",
-      "institucion": "Liceo De Colorado",
-      "lecciones": "3",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1568027",
       "regional": "Direc. Regional Educacion Coto",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -171,6 +174,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1568447",
+      "regional": "Direc. Regional Educacion Grande De Terraba",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Matemáticas",
+      "institucion": "Colegio Santa Eduviges",
+      "lecciones": "2",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1569307",
       "regional": "Direc. Regional Educacion Guapiles",
       "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
@@ -179,6 +192,16 @@
       "lecciones": "0",
       "rige": "09/12/2026",
       "vence": "28/03/2027"
+    },
+    {
+      "vacante": "1568207",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Profesional De Servicio Civil 1 B (G.De E.)",
+      "especialidad": "Equipos Interdisciplinarios / Orientación",
+      "institucion": "Ticaban (Rita)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2030"
     },
     {
       "vacante": "1568433",
@@ -199,6 +222,16 @@
       "lecciones": "44",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568611",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Profesor De Enseñanza Unidocente (I Y Ii Ciclos)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Las Colinas",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "30/04/2027"
     },
     {
       "vacante": "1569033",
@@ -231,6 +264,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1568849",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Director De Enseñanza General Básica 3 ( I Y Ii Ciclos)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "El Rosario (Rosario)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
       "vacante": "1569345",
       "regional": "Direc. Regional Educacion Occidente",
       "clasePuesto": "Oficial De Seguridad De Servicio Civil 1",
@@ -239,6 +282,16 @@
       "lecciones": "0",
       "rige": "09/12/2026",
       "vence": "30/07/2030"
+    },
+    {
+      "vacante": "1568367",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
+      "especialidad": "Labores Varias De Oficina",
+      "institucion": "C.T.P Zarcero",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2032"
     },
     {
       "vacante": "1568698",
@@ -261,21 +314,21 @@
       "vence": "31/01/2031"
     },
     {
+      "vacante": "1568510",
+      "regional": "Direc. Regional Educacion Perez Zeledon",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Inglés",
+      "institucion": "Liceo La Uvita",
+      "lecciones": "19",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1560175",
       "regional": "Direc. Regional Educacion San Jose - Oeste",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Religión",
       "institucion": "I.E.G.B. Yanuario Quesada",
-      "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1569322",
-      "regional": "Direc. Regional Educacion Zona Norte-Norte",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Gerencia Y Produccion En Cocina",
-      "institucion": "C.T.P De Guatuso",
       "lecciones": "4",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
@@ -287,6 +340,16 @@
       "especialidad": "Informática Educativa .Informática Para Iii Y Iv Ciclos",
       "institucion": "C.T.P De Guatuso",
       "lecciones": "20",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1569322",
+      "regional": "Direc. Regional Educacion Zona Norte-Norte",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Gerencia Y Produccion En Cocina",
+      "institucion": "C.T.P De Guatuso",
+      "lecciones": "4",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     }
