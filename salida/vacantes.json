@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-08T14:01:43.771Z",
-  "totalPais": 26,
+  "generado": "2026-12-08T14:20:34.593Z",
+  "totalPais": 27,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -61,6 +61,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1567850",
+      "regional": "Direc. Regional Educacion Cañas",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Estudios Sociales/Educación Cívica",
+      "institucion": "Liceo De Colorado",
+      "lecciones": "38",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
+    },
+    {
       "vacante": "1567887",
       "regional": "Direc. Regional Educacion Cañas",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -91,32 +101,12 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1567850",
-      "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Estudios Sociales/Educación Cívica",
-      "institucion": "Liceo De Colorado",
-      "lecciones": "38",
-      "rige": "01/02/2027",
-      "vence": "31/01/2031"
-    },
-    {
       "vacante": "1567904",
       "regional": "Direc. Regional Educacion Cañas",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Filosofía",
       "institucion": "Cindea Tilaran",
       "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1567856",
-      "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Educación Para El Hogar",
-      "institucion": "Liceo De Colorado",
-      "lecciones": "3",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -147,6 +137,16 @@
       "especialidad": "Música/Instrumento De Percusión",
       "institucion": "Escuelas De Musica Cañas",
       "lecciones": "22",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1567856",
+      "regional": "Direc. Regional Educacion Cañas",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Liceo De Colorado",
+      "lecciones": "3",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -239,6 +239,16 @@
       "lecciones": "0",
       "rige": "09/12/2026",
       "vence": "30/07/2030"
+    },
+    {
+      "vacante": "1568698",
+      "regional": "Direc. Regional Educacion Perez Zeledon",
+      "clasePuesto": "Auxiliar De Vigilancia De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "Republica Mexico (Cajon)",
+      "lecciones": "0",
+      "rige": "08/12/2026",
+      "vence": "31/01/2027"
     },
     {
       "vacante": "1568356",
