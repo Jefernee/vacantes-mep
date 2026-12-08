@@ -2,30 +2,30 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 36213,
+      "vecesVista": 36221,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 22535,
+      "vecesVista": 22543,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 6006,
+      "vecesVista": 6010,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4334,
+      "vecesVista": 4338,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -44,9 +44,9 @@
     },
     "Educación Para El Hogar": {
       "calce": "no interesa",
-      "vecesVista": 1959,
+      "vecesVista": 1960,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Artes Plásticas/Artes Plásticas": {
@@ -65,9 +65,9 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2335,
+      "vecesVista": 2336,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Español": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 7620,
+      "vecesVista": 7621,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -107,9 +107,9 @@
     },
     "Estudios Sociales/Educación Cívica": {
       "calce": "no interesa",
-      "vecesVista": 3162,
+      "vecesVista": 3164,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Trastornos Emocionales Y De Conducta": {
@@ -149,16 +149,16 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2199,
+      "vecesVista": 2204,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
       "calce": "no interesa",
-      "vecesVista": 513,
+      "vecesVista": 514,
       "primeraVez": "2026-09-04T17:00:36.807Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Social": {
@@ -240,9 +240,9 @@
     },
     "Dibujo Técnico": {
       "calce": "no interesa",
-      "vecesVista": 142,
+      "vecesVista": 143,
       "primeraVez": "2026-09-08T14:00:49.921Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Procesos Productivos E Inspección En La Industria Alimentaria": {
@@ -261,9 +261,9 @@
     },
     "Informática Educativa .Informática Para Iii Y Iv Ciclos": {
       "calce": "excluida",
-      "vecesVista": 1174,
+      "vecesVista": 1175,
       "primeraVez": "2026-09-08T14:00:49.921Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": false
     },
     "Informática En Programación": {
@@ -275,9 +275,9 @@
     },
     "Electromecánica": {
       "calce": "no interesa",
-      "vecesVista": 276,
+      "vecesVista": 277,
       "primeraVez": "2026-09-08T14:20:47.566Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Organizacion De Operaciones Y Servicios En Alimentos Y Bebidas": {
@@ -590,9 +590,9 @@
     },
     "Reparación De Los Sistemas De Vehículos Livianos": {
       "calce": "no interesa",
-      "vecesVista": 134,
+      "vecesVista": 135,
       "primeraVez": "2026-10-07T19:03:47.872Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     },
     "Informática En Redes De Computadoras": {
@@ -723,11 +723,11 @@
     },
     "Mecánica General": {
       "calce": "no interesa",
-      "vecesVista": 32,
+      "vecesVista": 33,
       "primeraVez": "2026-12-07T13:00:50.481Z",
-      "ultimaVez": "2026-12-07T23:40:36.883Z",
+      "ultimaVez": "2026-12-08T00:01:00.756Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-07T23:40:36.883Z"
+  "actualizado": "2026-12-08T00:01:00.756Z"
 }
