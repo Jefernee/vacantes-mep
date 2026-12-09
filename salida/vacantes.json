@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T12:20:35.497Z",
+  "generado": "2026-12-09T12:40:43.986Z",
   "totalPais": 38,
   "calzanVT6": 0,
   "advertencias": [],
@@ -145,22 +145,22 @@
       "vence": "01/04/2027"
     },
     {
-      "vacante": "1569049",
-      "regional": "Direc. Regional Educacion Guapiles",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Estudios Sociales/Educación Cívica",
-      "institucion": "Cindea Rio Jimenez",
-      "lecciones": "44",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1568647",
       "regional": "Direc. Regional Educacion Guapiles",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Filosofía",
       "institucion": "Cindea De Guacimo",
       "lecciones": "18",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1569049",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Estudios Sociales/Educación Cívica",
+      "institucion": "Cindea Rio Jimenez",
+      "lecciones": "44",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -225,16 +225,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1568786",
-      "regional": "Direc. Regional Educacion Nicoya",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Liceo Bocas De Nosara",
-      "lecciones": "3",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1568693",
       "regional": "Direc. Regional Educacion Nicoya",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -251,6 +241,16 @@
       "especialidad": "Religión",
       "institucion": "Liceo De Bocas De Nosara",
       "lecciones": "16",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568786",
+      "regional": "Direc. Regional Educacion Nicoya",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Liceo Bocas De Nosara",
+      "lecciones": "3",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
