@@ -2,23 +2,23 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 36764,
+      "vecesVista": 36773,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 22932,
+      "vecesVista": 22935,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 6346,
+      "vecesVista": 6347,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
@@ -65,9 +65,9 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2407,
+      "vecesVista": 2408,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Español": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 7752,
+      "vecesVista": 7756,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -128,9 +128,9 @@
     },
     "Informática Educativa. Informática Para I Y Ii Ciclos": {
       "calce": "excluida",
-      "vecesVista": 2791,
+      "vecesVista": 2793,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": false
     },
     "Contabilidad": {
@@ -142,23 +142,23 @@
     },
     "Informática En Desarrollo Del Software": {
       "calce": "exacta",
-      "vecesVista": 322,
+      "vecesVista": 323,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2519,
+      "vecesVista": 2522,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
       "calce": "no interesa",
-      "vecesVista": 585,
+      "vecesVista": 586,
       "primeraVez": "2026-09-04T17:00:36.807Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Social": {
@@ -170,9 +170,9 @@
     },
     "Francés": {
       "calce": "no interesa",
-      "vecesVista": 1658,
+      "vecesVista": 1659,
       "primeraVez": "2026-09-04T18:00:41.540Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Turismo Rural": {
@@ -247,9 +247,9 @@
     },
     "Procesos Productivos E Inspección En La Industria Alimentaria": {
       "calce": "no interesa",
-      "vecesVista": 269,
+      "vecesVista": 270,
       "primeraVez": "2026-09-08T14:00:49.921Z",
-      "ultimaVez": "2026-12-09T13:40:44.579Z",
+      "ultimaVez": "2026-12-09T14:00:34.591Z",
       "avisadaComoNueva": true
     },
     "Química": {
@@ -743,5 +743,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-09T13:40:44.579Z"
+  "actualizado": "2026-12-09T14:00:34.591Z"
 }
