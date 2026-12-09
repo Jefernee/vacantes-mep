@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T16:20:40.613Z",
+  "generado": "2026-12-09T16:40:39.468Z",
   "totalPais": 26,
   "calzanVT6": 1,
   "advertencias": [],
@@ -201,6 +201,16 @@
       "vence": "31/07/2029"
     },
     {
+      "vacante": "1568510",
+      "regional": "Direc. Regional Educacion Perez Zeledon",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Inglés",
+      "institucion": "Liceo La Uvita",
+      "lecciones": "19",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1569824",
       "regional": "Direc. Regional Educacion Perez Zeledon",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -217,16 +227,6 @@
       "especialidad": "Inglés",
       "institucion": "Col. Concepcion Daniel Flores",
       "lecciones": "8",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1568510",
-      "regional": "Direc. Regional Educacion Perez Zeledon",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Inglés",
-      "institucion": "Liceo La Uvita",
-      "lecciones": "19",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
