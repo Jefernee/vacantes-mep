@@ -2,23 +2,23 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 36917,
+      "vecesVista": 36922,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 22990,
+      "vecesVista": 22992,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 6396,
+      "vecesVista": 6398,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
@@ -65,9 +65,9 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2431,
+      "vecesVista": 2432,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": true
     },
     "Español": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 7818,
+      "vecesVista": 7820,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -128,9 +128,9 @@
     },
     "Informática Educativa. Informática Para I Y Ii Ciclos": {
       "calce": "excluida",
-      "vecesVista": 2824,
+      "vecesVista": 2825,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": false
     },
     "Contabilidad": {
@@ -142,23 +142,23 @@
     },
     "Informática En Desarrollo Del Software": {
       "calce": "exacta",
-      "vecesVista": 346,
+      "vecesVista": 347,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": true
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2582,
+      "vecesVista": 2584,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
       "calce": "no interesa",
-      "vecesVista": 609,
+      "vecesVista": 610,
       "primeraVez": "2026-09-04T17:00:36.807Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Social": {
@@ -170,9 +170,9 @@
     },
     "Francés": {
       "calce": "no interesa",
-      "vecesVista": 1694,
+      "vecesVista": 1696,
       "primeraVez": "2026-09-04T18:00:41.540Z",
-      "ultimaVez": "2026-12-09T21:40:42.278Z",
+      "ultimaVez": "2026-12-09T22:00:35.630Z",
       "avisadaComoNueva": true
     },
     "Turismo Rural": {
@@ -743,5 +743,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-09T21:40:42.278Z"
+  "actualizado": "2026-12-09T22:00:35.630Z"
 }
