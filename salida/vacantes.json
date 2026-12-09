@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T03:40:34.775Z",
+  "generado": "2026-12-09T06:48:19.074Z",
   "totalPais": 36,
   "calzanVT6": 0,
   "advertencias": [],
@@ -365,22 +365,22 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1569322",
-      "regional": "Direc. Regional Educacion Zona Norte-Norte",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Gerencia Y Produccion En Cocina",
-      "institucion": "C.T.P De Guatuso",
-      "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1569323",
       "regional": "Direc. Regional Educacion Zona Norte-Norte",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Informática Educativa .Informática Para Iii Y Iv Ciclos",
       "institucion": "C.T.P De Guatuso",
       "lecciones": "20",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1569322",
+      "regional": "Direc. Regional Educacion Zona Norte-Norte",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Gerencia Y Produccion En Cocina",
+      "institucion": "C.T.P De Guatuso",
+      "lecciones": "4",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     }
