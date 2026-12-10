@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-10T17:40:35.435Z",
-  "totalPais": 16,
+  "generado": "2026-12-10T18:00:42.207Z",
+  "totalPais": 15,
   "calzanVT6": 1,
   "advertencias": [],
   "especialidadesVistas": [
@@ -38,16 +38,6 @@
       "lecciones": "0",
       "rige": "14/12/2026",
       "vence": "31/01/2031"
-    },
-    {
-      "vacante": "1570232",
-      "regional": "Direc. Regional Educacion Desamparados",
-      "clasePuesto": "Asistente De Dirección Centro Educativo 2",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Liceo De Calle Fallas",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
     },
     {
       "vacante": "1570788",
@@ -90,21 +80,21 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1570583",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Matemáticas",
-      "institucion": "Liceo De El Roble",
-      "lecciones": "40",
-      "rige": "01/02/2027",
-      "vence": "31/07/2027"
-    },
-    {
       "vacante": "1570720",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Francés",
       "institucion": "Liceo Exp.Bilingüe De Belen",
+      "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "31/07/2027"
+    },
+    {
+      "vacante": "1570583",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Matemáticas",
+      "institucion": "Liceo De El Roble",
       "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/07/2027"
@@ -128,6 +118,16 @@
       "lecciones": "3",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1570864",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Francés",
+      "institucion": "Liceo De Chachagua",
+      "lecciones": "9",
+      "rige": "08/02/2027",
+      "vence": "19/03/2027"
     },
     {
       "vacante": "1569985",
@@ -158,16 +158,6 @@
       "lecciones": "0",
       "rige": "01/02/2026",
       "vence": "31/07/2030"
-    },
-    {
-      "vacante": "1569910",
-      "regional": "Direc. Regional Educacion San Carlos",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Francés",
-      "institucion": "Ctp De Platanar",
-      "lecciones": "27",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     },
     {
       "vacante": "1568381",
