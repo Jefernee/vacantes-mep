@@ -1,12 +1,13 @@
 {
-  "generado": "2026-12-10T16:40:41.222Z",
-  "totalPais": 15,
-  "calzanVT6": 0,
+  "generado": "2026-12-10T17:20:33.483Z",
+  "totalPais": 16,
+  "calzanVT6": 1,
   "advertencias": [],
   "especialidadesVistas": [
     "Filosofía",
     "Francés",
     "Informática Educativa .Informática Para Iii Y Iv Ciclos",
+    "Informática Empresarial",
     "Inglés",
     "Labores Varias De Oficina",
     "Matemáticas",
@@ -14,7 +15,19 @@
     "Sin Especialidad T-I",
     "Sin Especialidad T-Ii"
   ],
-  "interesantes": [],
+  "interesantes": [
+    {
+      "vacante": "1570779",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Informática Empresarial",
+      "institucion": "Liceo Los Lagos",
+      "lecciones": "4",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028",
+      "calce": "exacta"
+    }
+  ],
   "todas": [
     {
       "vacante": "1570161",
@@ -32,6 +45,16 @@
       "clasePuesto": "Asistente De Dirección Centro Educativo 2",
       "especialidad": "Sin Especialidad T-Ii",
       "institucion": "Liceo De Calle Fallas",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1570788",
+      "regional": "Direc. Regional Educacion Grande De Terraba",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Santa Cruz (Buenos Aires)",
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
@@ -67,14 +90,14 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1570187",
+      "vacante": "1570720",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Liceo Rodrigo Hernandez V.",
-      "lecciones": "33",
+      "especialidad": "Francés",
+      "institucion": "Liceo Exp.Bilingüe De Belen",
+      "lecciones": "40",
       "rige": "01/02/2027",
-      "vence": "31/01/2028"
+      "vence": "31/07/2027"
     },
     {
       "vacante": "1570583",
@@ -87,14 +110,14 @@
       "vence": "31/07/2027"
     },
     {
-      "vacante": "1570720",
+      "vacante": "1570779",
       "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Francés",
-      "institucion": "Liceo Exp.Bilingüe De Belen",
-      "lecciones": "40",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Informática Empresarial",
+      "institucion": "Liceo Los Lagos",
+      "lecciones": "4",
       "rige": "01/02/2027",
-      "vence": "31/07/2027"
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1570735",
