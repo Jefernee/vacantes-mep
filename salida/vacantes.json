@@ -1,13 +1,13 @@
 {
-  "generado": "2026-12-10T15:40:48.337Z",
-  "totalPais": 11,
+  "generado": "2026-12-10T16:00:48.795Z",
+  "totalPais": 12,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
-    "Filosofía",
     "Francés",
     "Informática Educativa .Informática Para Iii Y Iv Ciclos",
     "Inglés",
+    "Labores Varias De Oficina",
     "Matemáticas",
     "Religión",
     "Sin Especialidad T-I",
@@ -15,16 +15,6 @@
   ],
   "interesantes": [],
   "todas": [
-    {
-      "vacante": "1570065",
-      "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Cindea Abangares",
-      "lecciones": "6",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
     {
       "vacante": "1570161",
       "regional": "Direc. Regional Educacion Coto",
@@ -94,6 +84,26 @@
       "lecciones": "6",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1570656",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Auxiliar Administrativo",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "San Francisco De La Palmera",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2029"
+    },
+    {
+      "vacante": "1570657",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
+      "especialidad": "Labores Varias De Oficina",
+      "institucion": "El Tanque (Fortuna)",
+      "lecciones": "0",
+      "rige": "01/02/2026",
+      "vence": "31/07/2030"
     },
     {
       "vacante": "1569910",
