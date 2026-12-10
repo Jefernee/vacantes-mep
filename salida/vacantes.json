@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T20:40:41.418Z",
+  "generado": "2026-12-10T21:00:30.688Z",
   "totalPais": 14,
   "calzanVT6": 1,
   "advertencias": [],
@@ -70,21 +70,21 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1570583",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Matemáticas",
-      "institucion": "Liceo De El Roble",
-      "lecciones": "40",
-      "rige": "01/02/2027",
-      "vence": "31/07/2027"
-    },
-    {
       "vacante": "1570720",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Francés",
       "institucion": "Liceo Exp.Bilingüe De Belen",
+      "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "31/07/2027"
+    },
+    {
+      "vacante": "1570583",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Matemáticas",
+      "institucion": "Liceo De El Roble",
       "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/07/2027"
