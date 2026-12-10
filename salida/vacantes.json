@@ -1,9 +1,10 @@
 {
-  "generado": "2026-12-10T16:20:31.616Z",
-  "totalPais": 13,
+  "generado": "2026-12-10T16:40:41.222Z",
+  "totalPais": 15,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
+    "Filosofía",
     "Francés",
     "Informática Educativa .Informática Para Iii Y Iv Ciclos",
     "Inglés",
@@ -84,6 +85,26 @@
       "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/07/2027"
+    },
+    {
+      "vacante": "1570720",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Francés",
+      "institucion": "Liceo Exp.Bilingüe De Belen",
+      "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "31/07/2027"
+    },
+    {
+      "vacante": "1570735",
+      "regional": "Direc. Regional Educacion Nicoya",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Filosofía",
+      "institucion": "Liceo Samara",
+      "lecciones": "3",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1569985",
