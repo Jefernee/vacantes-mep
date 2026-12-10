@@ -2,23 +2,23 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 37033,
+      "vecesVista": 37034,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-10T13:03:00.507Z",
+      "ultimaVez": "2026-12-10T13:20:28.590Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23040,
+      "vecesVista": 23041,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-10T13:03:00.507Z",
+      "ultimaVez": "2026-12-10T13:20:28.590Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 6453,
+      "vecesVista": 6456,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-10T13:03:00.507Z",
+      "ultimaVez": "2026-12-10T13:20:28.590Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 7871,
+      "vecesVista": 7872,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-10T13:03:00.507Z",
+      "ultimaVez": "2026-12-10T13:20:28.590Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -149,9 +149,9 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2632,
+      "vecesVista": 2633,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-10T13:03:00.507Z",
+      "ultimaVez": "2026-12-10T13:20:28.590Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
@@ -170,9 +170,9 @@
     },
     "Francés": {
       "calce": "no interesa",
-      "vecesVista": 1744,
+      "vecesVista": 1745,
       "primeraVez": "2026-09-04T18:00:41.540Z",
-      "ultimaVez": "2026-12-10T13:03:00.507Z",
+      "ultimaVez": "2026-12-10T13:20:28.590Z",
       "avisadaComoNueva": true
     },
     "Turismo Rural": {
@@ -743,5 +743,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-10T13:03:00.507Z"
+  "actualizado": "2026-12-10T13:20:28.590Z"
 }
