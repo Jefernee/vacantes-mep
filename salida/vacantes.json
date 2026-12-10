@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-10T18:40:35.097Z",
-  "totalPais": 15,
+  "generado": "2026-12-10T19:00:36.318Z",
+  "totalPais": 14,
   "calzanVT6": 1,
   "advertencias": [],
   "especialidadesVistas": [
@@ -29,16 +29,6 @@
     }
   ],
   "todas": [
-    {
-      "vacante": "1570161",
-      "regional": "Direc. Regional Educacion Coto",
-      "clasePuesto": "Oficial De Seguridad De Servicio Civil 1",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "C.T.P. Carlos Ml. Vicente C.",
-      "lecciones": "0",
-      "rige": "14/12/2026",
-      "vence": "31/01/2031"
-    },
     {
       "vacante": "1570788",
       "regional": "Direc. Regional Educacion Grande De Terraba",
