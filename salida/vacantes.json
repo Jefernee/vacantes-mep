@@ -1,27 +1,14 @@
 {
-  "generado": "2026-12-11T16:40:26.735Z",
-  "totalPais": 4,
-  "calzanVT6": 1,
+  "generado": "2026-12-11T17:00:31.994Z",
+  "totalPais": 3,
+  "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
     "Educación Para El Hogar",
     "Francés",
-    "Informática Empresarial",
     "Sin Especialidad T-Ii"
   ],
-  "interesantes": [
-    {
-      "vacante": "1570779",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Informática Empresarial",
-      "institucion": "Liceo Los Lagos",
-      "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028",
-      "calce": "exacta"
-    }
-  ],
+  "interesantes": [],
   "todas": [
     {
       "vacante": "1570788",
@@ -42,16 +29,6 @@
       "lecciones": "35",
       "rige": "01/02/2027",
       "vence": "06/04/2027"
-    },
-    {
-      "vacante": "1570779",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Informática Empresarial",
-      "institucion": "Liceo Los Lagos",
-      "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     },
     {
       "vacante": "1570864",
