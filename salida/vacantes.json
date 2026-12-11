@@ -1,11 +1,10 @@
 {
-  "generado": "2026-12-11T17:41:07.678Z",
-  "totalPais": 2,
+  "generado": "2026-12-11T18:00:26.635Z",
+  "totalPais": 1,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
-    "Educación Para El Hogar",
-    "Francés"
+    "Educación Para El Hogar"
   ],
   "interesantes": [],
   "todas": [
@@ -18,16 +17,6 @@
       "lecciones": "35",
       "rige": "01/02/2027",
       "vence": "06/04/2027"
-    },
-    {
-      "vacante": "1570864",
-      "regional": "Direc. Regional Educacion Occidente",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Francés",
-      "institucion": "Liceo De Chachagua",
-      "lecciones": "9",
-      "rige": "08/02/2027",
-      "vence": "19/03/2027"
     }
   ]
 }
