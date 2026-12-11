@@ -1,12 +1,11 @@
 {
-  "generado": "2026-12-11T13:46:18.565Z",
-  "totalPais": 12,
+  "generado": "2026-12-11T14:00:48.935Z",
+  "totalPais": 10,
   "calzanVT6": 1,
   "advertencias": [],
   "especialidadesVistas": [
     "Filosofía",
     "Francés",
-    "Informática Educativa .Informática Para Iii Y Iv Ciclos",
     "Informática Empresarial",
     "Labores Varias De Oficina",
     "Matemáticas",
@@ -36,16 +35,6 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
-    },
-    {
-      "vacante": "1570576",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Auxiliar De Vigilancia De Centro Educativo",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "Liceo Ing Carlos A Pascua Z.",
-      "lecciones": "0",
-      "rige": "11/12/2026",
-      "vence": "31/07/2031"
     },
     {
       "vacante": "1570697",
@@ -116,16 +105,6 @@
       "lecciones": "9",
       "rige": "08/02/2027",
       "vence": "19/03/2027"
-    },
-    {
-      "vacante": "1569985",
-      "regional": "Direc. Regional Educacion Puntarenas",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Informática Educativa .Informática Para Iii Y Iv Ciclos",
-      "institucion": "Liceo De Chomes",
-      "lecciones": "6",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     },
     {
       "vacante": "1570656",
