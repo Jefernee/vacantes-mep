@@ -2,16 +2,16 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 37191,
+      "vecesVista": 37193,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T15:00:48.706Z",
+      "ultimaVez": "2026-12-11T15:20:36.113Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23155,
+      "vecesVista": 23156,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T15:00:48.706Z",
+      "ultimaVez": "2026-12-11T15:20:36.113Z",
       "avisadaComoNueva": true
     },
     "Religión": {
@@ -23,9 +23,9 @@
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4565,
+      "vecesVista": 4566,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T15:00:48.706Z",
+      "ultimaVez": "2026-12-11T15:20:36.113Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -149,9 +149,9 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2687,
+      "vecesVista": 2688,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-11T15:00:48.706Z",
+      "ultimaVez": "2026-12-11T15:20:36.113Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
@@ -170,9 +170,9 @@
     },
     "Francés": {
       "calce": "no interesa",
-      "vecesVista": 1848,
+      "vecesVista": 1850,
       "primeraVez": "2026-09-04T18:00:41.540Z",
-      "ultimaVez": "2026-12-11T15:00:48.706Z",
+      "ultimaVez": "2026-12-11T15:20:36.113Z",
       "avisadaComoNueva": true
     },
     "Turismo Rural": {
@@ -331,9 +331,9 @@
     },
     "Informática Empresarial": {
       "calce": "exacta",
-      "vecesVista": 220,
+      "vecesVista": 221,
       "primeraVez": "2026-09-11T17:20:46.418Z",
-      "ultimaVez": "2026-12-11T15:00:48.706Z",
+      "ultimaVez": "2026-12-11T15:20:36.113Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Preescolar": {
@@ -743,5 +743,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-11T15:00:48.706Z"
+  "actualizado": "2026-12-11T15:20:36.113Z"
 }
