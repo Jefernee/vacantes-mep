@@ -2,16 +2,16 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 37167,
+      "vecesVista": 37170,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T12:20:30.201Z",
+      "ultimaVez": "2026-12-11T12:40:34.076Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23141,
+      "vecesVista": 23143,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T12:20:30.201Z",
+      "ultimaVez": "2026-12-11T12:40:34.076Z",
       "avisadaComoNueva": true
     },
     "Religión": {
@@ -23,9 +23,9 @@
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4556,
+      "vecesVista": 4557,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T12:20:30.201Z",
+      "ultimaVez": "2026-12-11T12:40:34.076Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -65,9 +65,9 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2500,
+      "vecesVista": 2501,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T12:20:30.201Z",
+      "ultimaVez": "2026-12-11T12:40:34.076Z",
       "avisadaComoNueva": true
     },
     "Español": {
@@ -149,9 +149,9 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2678,
+      "vecesVista": 2679,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-11T12:20:30.201Z",
+      "ultimaVez": "2026-12-11T12:40:34.076Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
@@ -170,9 +170,9 @@
     },
     "Francés": {
       "calce": "no interesa",
-      "vecesVista": 1830,
+      "vecesVista": 1832,
       "primeraVez": "2026-09-04T18:00:41.540Z",
-      "ultimaVez": "2026-12-11T12:20:30.201Z",
+      "ultimaVez": "2026-12-11T12:40:34.076Z",
       "avisadaComoNueva": true
     },
     "Turismo Rural": {
@@ -261,9 +261,9 @@
     },
     "Informática Educativa .Informática Para Iii Y Iv Ciclos": {
       "calce": "excluida",
-      "vecesVista": 1340,
+      "vecesVista": 1341,
       "primeraVez": "2026-09-08T14:00:49.921Z",
-      "ultimaVez": "2026-12-11T12:20:30.201Z",
+      "ultimaVez": "2026-12-11T12:40:34.076Z",
       "avisadaComoNueva": false
     },
     "Informática En Programación": {
@@ -331,9 +331,9 @@
     },
     "Informática Empresarial": {
       "calce": "exacta",
-      "vecesVista": 211,
+      "vecesVista": 212,
       "primeraVez": "2026-09-11T17:20:46.418Z",
-      "ultimaVez": "2026-12-11T12:20:30.201Z",
+      "ultimaVez": "2026-12-11T12:40:34.076Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Preescolar": {
@@ -743,5 +743,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-11T12:20:30.201Z"
+  "actualizado": "2026-12-11T12:40:34.076Z"
 }
