@@ -1,11 +1,10 @@
 {
-  "generado": "2026-12-11T16:20:41.266Z",
-  "totalPais": 6,
+  "generado": "2026-12-11T16:40:26.735Z",
+  "totalPais": 4,
   "calzanVT6": 1,
   "advertencias": [],
   "especialidadesVistas": [
     "Educación Para El Hogar",
-    "Filosofía",
     "Francés",
     "Informática Empresarial",
     "Sin Especialidad T-Ii"
@@ -45,32 +44,12 @@
       "vence": "06/04/2027"
     },
     {
-      "vacante": "1570720",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Francés",
-      "institucion": "Liceo Exp.Bilingüe De Belen",
-      "lecciones": "40",
-      "rige": "01/02/2027",
-      "vence": "31/07/2027"
-    },
-    {
       "vacante": "1570779",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Informática Empresarial",
       "institucion": "Liceo Los Lagos",
       "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1570735",
-      "regional": "Direc. Regional Educacion Nicoya",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Liceo Samara",
-      "lecciones": "3",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
