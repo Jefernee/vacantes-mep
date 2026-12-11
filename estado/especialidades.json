@@ -44,9 +44,9 @@
     },
     "Educación Para El Hogar": {
       "calce": "no interesa",
-      "vecesVista": 2005,
+      "vecesVista": 2006,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T17:00:31.996Z",
+      "ultimaVez": "2026-12-11T17:20:33.327Z",
       "avisadaComoNueva": true
     },
     "Artes Plásticas/Artes Plásticas": {
@@ -170,9 +170,9 @@
     },
     "Francés": {
       "calce": "no interesa",
-      "vecesVista": 1858,
+      "vecesVista": 1859,
       "primeraVez": "2026-09-04T18:00:41.540Z",
-      "ultimaVez": "2026-12-11T17:00:31.996Z",
+      "ultimaVez": "2026-12-11T17:20:33.327Z",
       "avisadaComoNueva": true
     },
     "Turismo Rural": {
@@ -743,5 +743,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-11T17:00:31.996Z"
+  "actualizado": "2026-12-11T17:20:33.327Z"
 }
