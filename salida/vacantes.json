@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-11T16:00:34.250Z",
-  "totalPais": 7,
+  "generado": "2026-12-11T16:20:41.266Z",
+  "totalPais": 6,
   "calzanVT6": 1,
   "advertencias": [],
   "especialidadesVistas": [
@@ -8,7 +8,6 @@
     "Filosofía",
     "Francés",
     "Informática Empresarial",
-    "Sin Especialidad T-I",
     "Sin Especialidad T-Ii"
   ],
   "interesantes": [
@@ -44,16 +43,6 @@
       "lecciones": "35",
       "rige": "01/02/2027",
       "vence": "06/04/2027"
-    },
-    {
-      "vacante": "1570697",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Conserje De Centro Educativo",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "Tranquilino Saenz Rojas",
-      "lecciones": "0",
-      "rige": "18/01/2026",
-      "vence": "31/07/2031"
     },
     {
       "vacante": "1570720",

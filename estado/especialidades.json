@@ -2,9 +2,9 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 37196,
+      "vecesVista": 37197,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T16:00:34.252Z",
+      "ultimaVez": "2026-12-11T16:20:41.268Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
@@ -44,9 +44,9 @@
     },
     "Educación Para El Hogar": {
       "calce": "no interesa",
-      "vecesVista": 2002,
+      "vecesVista": 2003,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-11T16:00:34.252Z",
+      "ultimaVez": "2026-12-11T16:20:41.268Z",
       "avisadaComoNueva": true
     },
     "Artes Plásticas/Artes Plásticas": {
@@ -149,9 +149,9 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2690,
+      "vecesVista": 2691,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-11T16:00:34.252Z",
+      "ultimaVez": "2026-12-11T16:20:41.268Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
@@ -170,9 +170,9 @@
     },
     "Francés": {
       "calce": "no interesa",
-      "vecesVista": 1854,
+      "vecesVista": 1856,
       "primeraVez": "2026-09-04T18:00:41.540Z",
-      "ultimaVez": "2026-12-11T16:00:34.252Z",
+      "ultimaVez": "2026-12-11T16:20:41.268Z",
       "avisadaComoNueva": true
     },
     "Turismo Rural": {
@@ -331,9 +331,9 @@
     },
     "Informática Empresarial": {
       "calce": "exacta",
-      "vecesVista": 223,
+      "vecesVista": 224,
       "primeraVez": "2026-09-11T17:20:46.418Z",
-      "ultimaVez": "2026-12-11T16:00:34.252Z",
+      "ultimaVez": "2026-12-11T16:20:41.268Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Preescolar": {
@@ -743,5 +743,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-11T16:00:34.252Z"
+  "actualizado": "2026-12-11T16:20:41.268Z"
 }
