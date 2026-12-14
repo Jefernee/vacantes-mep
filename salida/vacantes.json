@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-14T21:00:34.439Z",
-  "totalPais": 29,
+  "generado": "2026-12-14T21:20:38.458Z",
+  "totalPais": 30,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -108,6 +108,16 @@
       "institucion": "Liceo Nuevo De Santo Domingo",
       "lecciones": "0",
       "rige": "01/02/2027",
+      "vence": "31/07/2031"
+    },
+    {
+      "vacante": "1572598",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Auxiliar De Vigilancia De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "Col. Noct. Herman Lopez H.",
+      "lecciones": "0",
+      "rige": "15/12/2026",
       "vence": "31/07/2031"
     },
     {
