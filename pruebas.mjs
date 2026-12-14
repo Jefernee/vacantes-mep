@@ -75,14 +75,22 @@ test('matemáticas no se lleva lo que no es suyo', () => {
 
 // ── El filtro de contabilidad, para el tercer destinatario ────────────────
 
-test('contabilidad calza con las dos formas que publica el MEP', () => {
-  for (const forma of ['Contabilidad', 'Contabilidad Y Finanzas', 'CONTABILIDAD Y FINANZAS', 'contabilidad']) {
+test('contabilidad calza con las especialidades de su oferta de servicio', () => {
+  const formas = [
+    'Contabilidad', 'Contabilidad Y Finanzas', 'CONTABILIDAD Y FINANZAS', 'contabilidad',
+    'Contabilidad Y Auditoría', 'Contabilidad Y Costos', 'Contabilidad Y Control Interno',
+    'Banca Y Finanzas', 'BANCA Y FINANZAS', 'Banca, Finanzas',
+    // Bilingües, tal como las publicó el MEP (con su error de ortografía).
+    'Accounting', 'Bilingual Accountig And Finance', 'Bilingual Accounting And Finance',
+    'Bilingual Banking And Finance', 'Banking & Finance',
+  ];
+  for (const forma of formas) {
     assert.equal(esContabilidad(forma), true, forma + ' debería ser contabilidad');
   }
 });
 
 test('contabilidad no se lleva lo que no es suyo', () => {
-  for (const ajena of ['Matemáticas', 'Informática Empresarial', 'Banca Y Finanzas', 'Secretariado Ejecutivo', '']) {
+  for (const ajena of ['Matemáticas', 'Informática Empresarial', 'Banca', 'Finanzas Personales', 'Secretariado Ejecutivo', 'Ejecutivo Comercial Y De Servicio Al Cliente', '']) {
     assert.equal(esContabilidad(ajena), false, ajena + ' no debería ser contabilidad');
   }
 });

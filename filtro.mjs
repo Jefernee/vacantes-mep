@@ -95,9 +95,29 @@ export const clasificar = (especialidad) => {
 export const esMatematicas = (especialidad) => normalizar(especialidad).includes('MATEMATIC');
 
 // ── Contabilidad, para el tercer destinatario ─────────────────────────────
-// Hoy el MEP publica "Contabilidad" y "Contabilidad Y Finanzas"; las dos son
-// suyas, igual que cualquier otra variante que empiece a usar.
-export const esContabilidad = (especialidad) => normalizar(especialidad).includes('CONTABILIDAD');
+// Las especialidades que pidió en su oferta de servicio (Profesor de Enseñanza
+// Técnico Profesional, III y IV ciclo):
+//   Contabilidad · Contabilidad y Auditoría · Contabilidad y Costos ·
+//   Contabilidad y Finanzas · Banca y Finanzas
+// Las cuatro primeras, y cualquier variante nueva ("Contabilidad Y Control
+// Interno" salió en octubre), las cubre la palabra CONTABILIDAD. "Banca y
+// Finanzas" no la lleva y hay que nombrarla aparte; se compara por fichas para
+// que "Banca Y Finanzas" y "Banca, Finanzas" calcen igual.
+//
+// Las bilingües también, a pedido suyo (14/12/2026), aunque no tenga la prueba de
+// inglés: puede que le sirvan igual. El MEP las publica en inglés y con errores:
+// "Accounting" y "Bilingual Accountig And Finance" (sic). Por eso se busca la
+// raíz ACCOUNT, que cubre las dos. "Banking" va por si aparece Banca bilingüe.
+const OTRAS_CONTABILIDAD = ['BANCA Y FINANZAS', 'BANKING FINANCE'];
+const RAICES_CONTABILIDAD = ['CONTABILIDAD', 'ACCOUNT'];
+
+export const esContabilidad = (especialidad) => {
+  const plano = normalizar(especialidad);
+  if (RAICES_CONTABILIDAD.some((r) => plano.includes(r))) return true;
+  const propias = fichas(especialidad);
+  if (!propias.length) return false;
+  return OTRAS_CONTABILIDAD.some((o) => contieneTodas(propias, fichas(o)));
+};
 
 // ── Comparar el menú con la tabla ─────────────────────────────────────────
 // El texto del menú y el de la tabla no calzan letra por letra: el menú dice
