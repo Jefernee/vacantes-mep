@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-14T20:40:35.214Z",
-  "totalPais": 28,
+  "generado": "2026-12-14T21:00:34.439Z",
+  "totalPais": 29,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -20,6 +20,16 @@
   ],
   "interesantes": [],
   "todas": [
+    {
+      "vacante": "1571908",
+      "regional": "Administracion Regional Del Sist. Educ.",
+      "clasePuesto": "Supervisor De Educación",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Dirección Regional De Educación Sarapiquí",
+      "lecciones": "0",
+      "rige": "02/01/2027",
+      "vence": "31/01/2032"
+    },
     {
       "vacante": "1571258",
       "regional": "Direc. Regional Educacion De Sarapiqui",
@@ -111,16 +121,6 @@
       "vence": "31/07/2031"
     },
     {
-      "vacante": "1572459",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
-      "especialidad": "Labores Varias De Oficina",
-      "institucion": "Liceo La Aurora",
-      "lecciones": "0",
-      "rige": "04/01/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1571512",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
@@ -131,6 +131,16 @@
       "vence": "28/02/2027"
     },
     {
+      "vacante": "1572459",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
+      "especialidad": "Labores Varias De Oficina",
+      "institucion": "Liceo La Aurora",
+      "lecciones": "0",
+      "rige": "04/01/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1572488",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -139,6 +149,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1572435",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Contabilidad",
+      "institucion": "Ctp Santo Domingo",
+      "lecciones": "16",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1572159",
@@ -156,16 +176,6 @@
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Informática Educativa .Informática Para Iii Y Iv Ciclos",
       "institucion": "Ctp Ing. Carlos Pascua Zúñiga",
-      "lecciones": "16",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1572435",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Contabilidad",
-      "institucion": "Ctp Santo Domingo",
       "lecciones": "16",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
