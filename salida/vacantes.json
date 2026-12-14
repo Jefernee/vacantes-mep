@@ -1,12 +1,13 @@
 {
-  "generado": "2026-12-14T16:40:34.211Z",
-  "totalPais": 14,
+  "generado": "2026-12-14T17:00:33.751Z",
+  "totalPais": 15,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
     "Artes Industriales",
     "Contabilidad",
     "Educación Para El Hogar",
+    "Estudios Sociales/Educación Cívica",
     "Filosofía",
     "Física",
     "Informática Educativa .Informática Para Iii Y Iv Ciclos",
@@ -96,6 +97,16 @@
       "lecciones": "0",
       "rige": "08/02/2026",
       "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1571252",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Estudios Sociales/Educación Cívica",
+      "institucion": "C.T.P Santo Cristo De Esquipulas",
+      "lecciones": "6",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1571067",
