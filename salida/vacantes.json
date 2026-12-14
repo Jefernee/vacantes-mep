@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-14T13:21:00.782Z",
-  "totalPais": 12,
+  "generado": "2026-12-14T13:40:57.487Z",
+  "totalPais": 13,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -11,6 +11,7 @@
     "Física",
     "Inglés",
     "Labores Varias De Oficina",
+    "Sin Especialidad T-I",
     "Sin Especialidad T-Ii"
   ],
   "interesantes": [],
@@ -114,6 +115,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "30/04/2027"
+    },
+    {
+      "vacante": "1571922",
+      "regional": "Direc. Regional Educacion San Carlos",
+      "clasePuesto": "Conserje De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "C.T.P. Nataniel Arias Murillo",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "30/11/2027"
     },
     {
       "vacante": "1571570",
