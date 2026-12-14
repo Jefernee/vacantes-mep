@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T22:40:38.811Z",
+  "generado": "2026-12-14T23:00:36.394Z",
   "totalPais": 30,
   "calzanVT6": 0,
   "advertencias": [],
@@ -131,16 +131,6 @@
       "vence": "31/07/2031"
     },
     {
-      "vacante": "1572459",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
-      "especialidad": "Labores Varias De Oficina",
-      "institucion": "Liceo La Aurora",
-      "lecciones": "0",
-      "rige": "04/01/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1571512",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
@@ -151,6 +141,16 @@
       "vence": "28/02/2027"
     },
     {
+      "vacante": "1572459",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
+      "especialidad": "Labores Varias De Oficina",
+      "institucion": "Liceo La Aurora",
+      "lecciones": "0",
+      "rige": "04/01/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1572488",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -159,6 +159,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1572435",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Contabilidad",
+      "institucion": "Ctp Santo Domingo",
+      "lecciones": "16",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1572159",
@@ -176,16 +186,6 @@
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Informática Educativa .Informática Para Iii Y Iv Ciclos",
       "institucion": "Ctp Ing. Carlos Pascua Zúñiga",
-      "lecciones": "16",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1572435",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Contabilidad",
-      "institucion": "Ctp Santo Domingo",
       "lecciones": "16",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
