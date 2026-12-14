@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-14T19:21:04.607Z",
-  "totalPais": 24,
+  "generado": "2026-12-14T19:40:47.078Z",
+  "totalPais": 26,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -14,6 +14,7 @@
     "Informática Educativa. Informática Para I Y Ii Ciclos",
     "Inglés",
     "Labores Varias De Oficina",
+    "Religión",
     "Sin Especialidad T-I",
     "Sin Especialidad T-Ii"
   ],
@@ -28,6 +29,16 @@
       "lecciones": "8",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1572490",
+      "regional": "Direc. Regional Educacion Grande De Terraba",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Estudios Sociales/Educación Cívica",
+      "institucion": "Liceo Rural Bahia Drake",
+      "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "30/06/2027"
     },
     {
       "vacante": "1572314",
@@ -80,6 +91,16 @@
       "vence": "31/07/2031"
     },
     {
+      "vacante": "1572459",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
+      "especialidad": "Labores Varias De Oficina",
+      "institucion": "Liceo La Aurora",
+      "lecciones": "0",
+      "rige": "04/01/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1571512",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
@@ -90,14 +111,14 @@
       "vence": "28/02/2027"
     },
     {
-      "vacante": "1572459",
+      "vacante": "1572488",
       "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
-      "especialidad": "Labores Varias De Oficina",
-      "institucion": "Liceo La Aurora",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Domingo Gonzalez Perez",
       "lecciones": "0",
-      "rige": "04/01/2027",
-      "vence": "31/01/2028"
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
     },
     {
       "vacante": "1572435",
@@ -140,16 +161,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1572379",
-      "regional": "Direc. Regional Educacion Occidente",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Jose Joaquin Salas Perez",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1571094",
       "regional": "Direc. Regional Educacion Occidente",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -158,6 +169,16 @@
       "lecciones": "0",
       "rige": "08/02/2026",
       "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1572379",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Jose Joaquin Salas Perez",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1571252",
