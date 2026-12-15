@@ -2,30 +2,30 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 37467,
+      "vecesVista": 37475,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23252,
+      "vecesVista": 23255,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 6558,
+      "vecesVista": 6560,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4632,
+      "vecesVista": 4634,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -44,9 +44,9 @@
     },
     "Educación Para El Hogar": {
       "calce": "no interesa",
-      "vecesVista": 2200,
+      "vecesVista": 2201,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Artes Plásticas/Artes Plásticas": {
@@ -79,9 +79,9 @@
     },
     "Física": {
       "calce": "no interesa",
-      "vecesVista": 998,
+      "vecesVista": 999,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Secretariado Ejecutivo": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 7984,
+      "vecesVista": 7986,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -107,9 +107,9 @@
     },
     "Estudios Sociales/Educación Cívica": {
       "calce": "no interesa",
-      "vecesVista": 3329,
+      "vecesVista": 3331,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Trastornos Emocionales Y De Conducta": {
@@ -128,16 +128,16 @@
     },
     "Informática Educativa. Informática Para I Y Ii Ciclos": {
       "calce": "excluida",
-      "vecesVista": 2872,
+      "vecesVista": 2873,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": false
     },
     "Contabilidad": {
       "calce": "no interesa",
-      "vecesVista": 935,
+      "vecesVista": 937,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Informática En Desarrollo Del Software": {
@@ -149,9 +149,9 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2733,
+      "vecesVista": 2734,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
@@ -261,9 +261,9 @@
     },
     "Informática Educativa .Informática Para Iii Y Iv Ciclos": {
       "calce": "excluida",
-      "vecesVista": 1437,
+      "vecesVista": 1440,
       "primeraVez": "2026-09-08T14:00:49.921Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": false
     },
     "Informática En Programación": {
@@ -366,9 +366,9 @@
     },
     "Artes Industriales": {
       "calce": "no interesa",
-      "vecesVista": 950,
+      "vecesVista": 952,
       "primeraVez": "2026-09-14T13:00:44.125Z",
-      "ultimaVez": "2026-12-15T02:40:35.764Z",
+      "ultimaVez": "2026-12-15T03:00:32.634Z",
       "avisadaComoNueva": true
     },
     "Rehabilitación / Ocupacional": {
@@ -743,5 +743,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-15T02:40:35.764Z"
+  "actualizado": "2026-12-15T03:00:32.634Z"
 }
