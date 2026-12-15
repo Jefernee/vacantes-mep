@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T20:20:35.717Z",
+  "generado": "2026-12-15T20:40:30.586Z",
   "totalPais": 56,
   "calzanVT6": 0,
   "advertencias": [],
@@ -56,16 +56,6 @@
       "vence": "30/04/2027"
     },
     {
-      "vacante": "1571737",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Josefa Calderon Naranjo",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2030"
-    },
-    {
       "vacante": "1571403",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)",
@@ -74,6 +64,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1571737",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Josefa Calderon Naranjo",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2030"
     },
     {
       "vacante": "1571342",
@@ -126,6 +126,36 @@
       "vence": "31/01/2032"
     },
     {
+      "vacante": "1571374",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Fray Jose Liendo Goigochea",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1571440",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Fray Jose Liendo Goigochea",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1571301",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Pbro. Juan Dios Trejos P.",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
       "vacante": "1571409",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -134,6 +164,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2030"
+    },
+    {
+      "vacante": "1571042",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Ricardo Jimenez Oreamuno",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1571757",
@@ -166,62 +206,22 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1571374",
+      "vacante": "1570843",
       "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Fray Jose Liendo Goigochea",
-      "lecciones": "0",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Física",
+      "institucion": "Liceo Vicente Lachner Sandoval",
+      "lecciones": "24",
       "rige": "01/02/2027",
-      "vence": "31/01/2032"
+      "vence": "31/01/2028"
     },
     {
-      "vacante": "1571440",
+      "vacante": "1568182",
       "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Fray Jose Liendo Goigochea",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
-      "vacante": "1571042",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Religión",
-      "institucion": "Ricardo Jimenez Oreamuno",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1571301",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Pbro. Juan Dios Trejos P.",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
-      "vacante": "1571589",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Matemáticas",
-      "institucion": "Liceo De San Diego",
-      "lecciones": "10",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1571752",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Liceo Enrique Guier Saenz",
-      "lecciones": "9",
+      "institucion": "Liceo Braulio Carrillo",
+      "lecciones": "11",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -236,22 +236,12 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1571789",
+      "vacante": "1571589",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Liceo De Corralillo",
-      "lecciones": "1",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1570843",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Física",
-      "institucion": "Liceo Vicente Lachner Sandoval",
-      "lecciones": "24",
+      "especialidad": "Matemáticas",
+      "institucion": "Liceo De San Diego",
+      "lecciones": "10",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -266,12 +256,22 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1568182",
+      "vacante": "1571789",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Religión",
-      "institucion": "Liceo Braulio Carrillo",
-      "lecciones": "11",
+      "institucion": "Liceo De Corralillo",
+      "lecciones": "1",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1571752",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Filosofía",
+      "institucion": "Liceo Enrique Guier Saenz",
+      "lecciones": "9",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -446,21 +446,21 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1571253",
-      "regional": "Direc. Regional Educacion Occidente",
-      "clasePuesto": "Conserje De Centro Educativo",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "C.T.P Santo Cristo De Esquipulas",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
       "vacante": "1572343",
       "regional": "Direc. Regional Educacion Occidente",
       "clasePuesto": "Conserje De Centro Educativo",
       "especialidad": "Sin Especialidad T-I",
       "institucion": "Otilio Ulate Blanco (Zarcero)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1571253",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Conserje De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "C.T.P Santo Cristo De Esquipulas",
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
