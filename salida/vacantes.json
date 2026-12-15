@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T02:20:36.635Z",
+  "generado": "2026-12-15T02:40:35.762Z",
   "totalPais": 30,
   "calzanVT6": 0,
   "advertencias": [],
@@ -131,16 +131,6 @@
       "vence": "31/07/2031"
     },
     {
-      "vacante": "1571512",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
-      "especialidad": "Labores Varias De Oficina",
-      "institucion": "Liceo Santa Barbara",
-      "lecciones": "0",
-      "rige": "04/01/2027",
-      "vence": "28/02/2027"
-    },
-    {
       "vacante": "1572459",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
@@ -149,6 +139,16 @@
       "lecciones": "0",
       "rige": "04/01/2027",
       "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1571512",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
+      "especialidad": "Labores Varias De Oficina",
+      "institucion": "Liceo Santa Barbara",
+      "lecciones": "0",
+      "rige": "04/01/2027",
+      "vence": "28/02/2027"
     },
     {
       "vacante": "1572488",
