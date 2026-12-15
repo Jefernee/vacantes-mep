@@ -2,30 +2,30 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 37559,
+      "vecesVista": 37565,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23290,
+      "vecesVista": 23293,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 6586,
+      "vecesVista": 6590,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4654,
+      "vecesVista": 4655,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -65,9 +65,9 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2508,
+      "vecesVista": 2509,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Español": {
@@ -93,23 +93,23 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 8008,
+      "vecesVista": 8010,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
       "calce": "no interesa",
-      "vecesVista": 2278,
+      "vecesVista": 2279,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Estudios Sociales/Educación Cívica": {
       "calce": "no interesa",
-      "vecesVista": 3353,
+      "vecesVista": 3355,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Trastornos Emocionales Y De Conducta": {
@@ -128,16 +128,16 @@
     },
     "Informática Educativa. Informática Para I Y Ii Ciclos": {
       "calce": "excluida",
-      "vecesVista": 2884,
+      "vecesVista": 2885,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": false
     },
     "Contabilidad": {
       "calce": "no interesa",
-      "vecesVista": 957,
+      "vecesVista": 958,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Informática En Desarrollo Del Software": {
@@ -191,9 +191,9 @@
     },
     "Enseñanza Especial . Retardo Mental": {
       "calce": "no interesa",
-      "vecesVista": 1937,
+      "vecesVista": 1938,
       "primeraVez": "2026-09-07T14:53:06.317Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Problemas De Aprendizaje": {
@@ -261,9 +261,9 @@
     },
     "Informática Educativa .Informática Para Iii Y Iv Ciclos": {
       "calce": "excluida",
-      "vecesVista": 1473,
+      "vecesVista": 1476,
       "primeraVez": "2026-09-08T14:00:49.921Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": false
     },
     "Informática En Programación": {
@@ -310,9 +310,9 @@
     },
     "Producción Agrícola Y Pecuaria": {
       "calce": "no interesa",
-      "vecesVista": 375,
+      "vecesVista": 376,
       "primeraVez": "2026-09-10T17:00:38.825Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Administración Y Operación Aduanera": {
@@ -366,9 +366,9 @@
     },
     "Artes Industriales": {
       "calce": "no interesa",
-      "vecesVista": 974,
+      "vecesVista": 976,
       "primeraVez": "2026-09-14T13:00:44.125Z",
-      "ultimaVez": "2026-12-15T13:20:37.865Z",
+      "ultimaVez": "2026-12-15T13:40:37.481Z",
       "avisadaComoNueva": true
     },
     "Rehabilitación / Ocupacional": {
@@ -743,5 +743,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-15T13:20:37.865Z"
+  "actualizado": "2026-12-15T13:40:37.481Z"
 }
