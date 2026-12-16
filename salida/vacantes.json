@@ -1,13 +1,8 @@
 {
-  "generado": "2026-12-16T13:04:32.926Z",
-  "totalPais": 44,
+  "generado": "2026-12-16T13:20:36.518Z",
+  "totalPais": 45,
   "calzanVT6": 0,
-  "advertencias": [
-    "Regional Educación Desamparados: no se pudo leer — page.selectOption: Timeout 30000ms exceeded.",
-    "Regional Educación Los Santos: no se pudo leer — page.selectOption: Timeout 30000ms exceeded.",
-    "Regional Educación Perez Zeledon: no se pudo leer — page.selectOption: Timeout 30000ms exceeded.",
-    "Regional Educación San Jose - Oeste: no se pudo leer — page.selectOption: Timeout 30000ms exceeded."
-  ],
+  "advertencias": [],
   "especialidadesVistas": [
     "Artes Industriales",
     "Ciencias",
@@ -27,6 +22,16 @@
   ],
   "interesantes": [],
   "todas": [
+    {
+      "vacante": "1573124",
+      "regional": "Administracion Regional Del Sist. Educ.",
+      "clasePuesto": "Asistente De Asesoría Y Supervisión",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Dirección Regional De Educación Desamparados",
+      "lecciones": "0",
+      "rige": "15/01/2027",
+      "vence": "31/01/2032"
+    },
     {
       "vacante": "1567880",
       "regional": "Direc. Regional Educacion Cañas",
@@ -78,16 +83,6 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1571357",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Orientador Asistente",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Liceo Elias Leiva Quiros",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/07/2028"
-    },
-    {
       "vacante": "1570880",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Orientador Asistente",
@@ -96,6 +91,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2030"
+    },
+    {
+      "vacante": "1571357",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Orientador Asistente",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Liceo Elias Leiva Quiros",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2028"
     },
     {
       "vacante": "1571847",
@@ -138,14 +143,14 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1571409",
+      "vacante": "1571042",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "San Diego (San Diego)",
+      "especialidad": "Religión",
+      "institucion": "Ricardo Jimenez Oreamuno",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/07/2030"
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1571301",
@@ -158,14 +163,14 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1571042",
+      "vacante": "1571409",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Ricardo Jimenez Oreamuno",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "San Diego (San Diego)",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/01/2028"
+      "vence": "31/07/2030"
     },
     {
       "vacante": "1571757",
@@ -198,36 +203,6 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1571789",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Liceo De Corralillo",
-      "lecciones": "1",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1571861",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Estudios Sociales/Educación Cívica",
-      "institucion": "Unidad Pedagogica Rafael Hernandez Madriz",
-      "lecciones": "40",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1570843",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Física",
-      "institucion": "Liceo Vicente Lachner Sandoval",
-      "lecciones": "24",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1571794",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -238,12 +213,22 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1568182",
+      "vacante": "1571589",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Matemáticas",
+      "institucion": "Liceo De San Diego",
+      "lecciones": "10",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1571789",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
       "especialidad": "Religión",
-      "institucion": "Liceo Braulio Carrillo",
-      "lecciones": "11",
+      "institucion": "Liceo De Corralillo",
+      "lecciones": "1",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -258,12 +243,32 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1571589",
+      "vacante": "1570843",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Matemáticas",
-      "institucion": "Liceo De San Diego",
-      "lecciones": "10",
+      "especialidad": "Física",
+      "institucion": "Liceo Vicente Lachner Sandoval",
+      "lecciones": "24",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1571861",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Estudios Sociales/Educación Cívica",
+      "institucion": "Unidad Pedagogica Rafael Hernandez Madriz",
+      "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568182",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Liceo Braulio Carrillo",
+      "lecciones": "11",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -308,22 +313,22 @@
       "vence": "31/01/2029"
     },
     {
-      "vacante": "1571755",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Educación Para El Hogar",
-      "institucion": "Liceo Enrique Guier Saenz",
-      "lecciones": "42",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1571333",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Educación Para El Hogar",
       "institucion": "Liceo San Francisco Agua Cal.",
       "lecciones": "27",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1571755",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Liceo Enrique Guier Saenz",
+      "lecciones": "42",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -438,16 +443,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1570773",
-      "regional": "Direc. Regional Educacion Puntarenas",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Jose Francisco Perez Muñoz",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2031"
-    },
-    {
       "vacante": "1571330",
       "regional": "Direc. Regional Educacion Puntarenas",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -456,6 +451,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1570773",
+      "regional": "Direc. Regional Educacion Puntarenas",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Jose Francisco Perez Muñoz",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
     },
     {
       "vacante": "1572923",
