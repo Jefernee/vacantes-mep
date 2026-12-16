@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T11:00:40.776Z",
+  "generado": "2026-12-16T11:01:42.338Z",
   "totalPais": 54,
   "calzanVT6": 0,
   "advertencias": [],
@@ -76,16 +76,6 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1571357",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Orientador Asistente",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Liceo Elias Leiva Quiros",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/07/2028"
-    },
-    {
       "vacante": "1570880",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Orientador Asistente",
@@ -94,6 +84,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2030"
+    },
+    {
+      "vacante": "1571357",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Orientador Asistente",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Liceo Elias Leiva Quiros",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2028"
     },
     {
       "vacante": "1571847",
@@ -126,16 +126,6 @@
       "vence": "31/07/2030"
     },
     {
-      "vacante": "1571042",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Ricardo Jimenez Oreamuno",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1571374",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -151,6 +141,16 @@
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
       "especialidad": "Sin Especialidad T-Ii",
       "institucion": "Fray Jose Liendo Goigochea",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1571301",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Pbro. Juan Dios Trejos P.",
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
@@ -186,14 +186,24 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1571301",
+      "vacante": "1571042",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Pbro. Juan Dios Trejos P.",
+      "especialidad": "Religión",
+      "institucion": "Ricardo Jimenez Oreamuno",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/01/2032"
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1570843",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Física",
+      "institucion": "Liceo Vicente Lachner Sandoval",
+      "lecciones": "24",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1571794",
@@ -216,26 +226,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1568182",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Liceo Braulio Carrillo",
-      "lecciones": "11",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1570843",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Física",
-      "institucion": "Liceo Vicente Lachner Sandoval",
-      "lecciones": "24",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1571589",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -252,6 +242,16 @@
       "especialidad": "Religión",
       "institucion": "Liceo De Corralillo",
       "lecciones": "1",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568182",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Liceo Braulio Carrillo",
+      "lecciones": "11",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -346,16 +346,6 @@
       "vence": "31/07/2028"
     },
     {
-      "vacante": "1572723",
-      "regional": "Direc. Regional Educacion Coto",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Independencia (Jimenez)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1570816",
       "regional": "Direc. Regional Educacion Coto",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -364,6 +354,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1572723",
+      "regional": "Direc. Regional Educacion Coto",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Independencia (Jimenez)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1563656",
@@ -486,16 +486,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1571330",
-      "regional": "Direc. Regional Educacion Puntarenas",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Montero Y Palito (Manzanillo)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1570773",
       "regional": "Direc. Regional Educacion Puntarenas",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -504,6 +494,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1571330",
+      "regional": "Direc. Regional Educacion Puntarenas",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Montero Y Palito (Manzanillo)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1572923",
