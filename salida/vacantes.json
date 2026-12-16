@@ -1,10 +1,11 @@
 {
-  "generado": "2026-12-16T16:00:40.041Z",
-  "totalPais": 17,
+  "generado": "2026-12-16T16:20:44.012Z",
+  "totalPais": 18,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
     "Artes Industriales",
+    "Ciencias",
     "Diseño Y Construcción De Muebles Y Estructuras",
     "Filosofía",
     "Informática Educativa. Informática Para I Y Ii Ciclos",
@@ -57,6 +58,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "01/02/2028"
+    },
+    {
+      "vacante": "1573671",
+      "regional": "Direc. Regional Educacion Grande De Terraba",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Ciencias",
+      "institucion": "Nocturno Pacifico Sur",
+      "lecciones": "15",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1571272",

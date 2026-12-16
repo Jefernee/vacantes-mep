@@ -2,30 +2,30 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 38677,
+      "vecesVista": 38681,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23530,
+      "vecesVista": 23534,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 7047,
+      "vecesVista": 7048,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4775,
+      "vecesVista": 4776,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -65,9 +65,9 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2612,
+      "vecesVista": 2613,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Español": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 8134,
+      "vecesVista": 8135,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -128,9 +128,9 @@
     },
     "Informática Educativa. Informática Para I Y Ii Ciclos": {
       "calce": "excluida",
-      "vecesVista": 3002,
+      "vecesVista": 3003,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": false
     },
     "Contabilidad": {
@@ -149,9 +149,9 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2802,
+      "vecesVista": 2803,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
@@ -184,9 +184,9 @@
     },
     "Ciencias": {
       "calce": "no interesa",
-      "vecesVista": 1968,
+      "vecesVista": 1969,
       "primeraVez": "2026-09-07T13:00:46.279Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Retardo Mental": {
@@ -366,9 +366,9 @@
     },
     "Artes Industriales": {
       "calce": "no interesa",
-      "vecesVista": 1086,
+      "vecesVista": 1087,
       "primeraVez": "2026-09-14T13:00:44.125Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Rehabilitación / Ocupacional": {
@@ -639,9 +639,9 @@
     },
     "Turismo En Hotelería Y Eventos Especiales": {
       "calce": "no interesa",
-      "vecesVista": 101,
+      "vecesVista": 102,
       "primeraVez": "2026-10-21T15:00:54.504Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     },
     "Gestion De La Produccion": {
@@ -744,11 +744,11 @@
     },
     "Diseño Y Construcción De Muebles Y Estructuras": {
       "calce": "no interesa",
-      "vecesVista": 7,
+      "vecesVista": 8,
       "primeraVez": "2026-12-16T14:00:36.396Z",
-      "ultimaVez": "2026-12-16T16:00:40.042Z",
+      "ultimaVez": "2026-12-16T16:20:44.013Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-16T16:00:40.042Z"
+  "actualizado": "2026-12-16T16:20:44.013Z"
 }
