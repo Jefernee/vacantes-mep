@@ -2,30 +2,30 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 38788,
+      "vecesVista": 38796,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23602,
+      "vecesVista": 23606,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 7069,
+      "vecesVista": 7071,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4791,
+      "vecesVista": 4792,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -65,9 +65,9 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2632,
+      "vecesVista": 2633,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Español": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 8173,
+      "vecesVista": 8175,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -149,9 +149,9 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2822,
+      "vecesVista": 2823,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
@@ -184,9 +184,9 @@
     },
     "Ciencias": {
       "calce": "no interesa",
-      "vecesVista": 1988,
+      "vecesVista": 1989,
       "primeraVez": "2026-09-07T13:00:46.279Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Retardo Mental": {
@@ -513,9 +513,9 @@
     },
     "Agro Industria Con Tecnología Agrícola": {
       "calce": "no interesa",
-      "vecesVista": 56,
+      "vecesVista": 57,
       "primeraVez": "2026-09-29T16:00:43.050Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Administración Educativa": {
@@ -744,25 +744,25 @@
     },
     "Diseño Y Construcción De Muebles Y Estructuras": {
       "calce": "no interesa",
-      "vecesVista": 27,
+      "vecesVista": 28,
       "primeraVez": "2026-12-16T14:00:36.396Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Música/Corno Francés": {
       "calce": "no interesa",
-      "vecesVista": 10,
+      "vecesVista": 11,
       "primeraVez": "2026-12-16T19:40:33.114Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     },
     "Música/Trombón": {
       "calce": "no interesa",
-      "vecesVista": 9,
+      "vecesVista": 10,
       "primeraVez": "2026-12-16T20:00:49.518Z",
-      "ultimaVez": "2026-12-16T22:20:34.702Z",
+      "ultimaVez": "2026-12-16T22:40:51.147Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-16T22:20:34.702Z"
+  "actualizado": "2026-12-16T22:40:51.147Z"
 }
