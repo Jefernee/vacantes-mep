@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T20:40:34.535Z",
-  "totalPais": 19,
+  "generado": "2026-12-16T21:00:34.164Z",
+  "totalPais": 20,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -169,6 +169,16 @@
       "vence": "13/08/2027"
     },
     {
+      "vacante": "1574199",
+      "regional": "Direc. Regional Educacion Puriscal",
+      "clasePuesto": "Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Cañales Arriba (Santiago)",
+      "lecciones": "0",
+      "rige": "04/01/2027",
+      "vence": "30/01/2030"
+    },
+    {
       "vacante": "1573597",
       "regional": "Direc. Regional Educacion Puriscal",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -179,22 +189,22 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1574107",
-      "regional": "Direc. Regional Educacion Puriscal",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Música/Trombón",
-      "institucion": "Escuelas De Musica Puriscal",
-      "lecciones": "40",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1574047",
       "regional": "Direc. Regional Educacion Puriscal",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Música/Corno Francés",
       "institucion": "Escuelas De Musica Puriscal",
       "lecciones": "4",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1574107",
+      "regional": "Direc. Regional Educacion Puriscal",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Música/Trombón",
+      "institucion": "Escuelas De Musica Puriscal",
+      "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
