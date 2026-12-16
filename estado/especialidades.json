@@ -2,30 +2,30 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 38650,
+      "vecesVista": 38654,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23507,
+      "vecesVista": 23510,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 7039,
+      "vecesVista": 7041,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4768,
+      "vecesVista": 4769,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 8127,
+      "vecesVista": 8128,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -128,9 +128,9 @@
     },
     "Informática Educativa. Informática Para I Y Ii Ciclos": {
       "calce": "excluida",
-      "vecesVista": 2995,
+      "vecesVista": 2996,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
       "avisadaComoNueva": false
     },
     "Contabilidad": {
@@ -149,9 +149,9 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2795,
+      "vecesVista": 2796,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
@@ -366,9 +366,9 @@
     },
     "Artes Industriales": {
       "calce": "no interesa",
-      "vecesVista": 1079,
+      "vecesVista": 1080,
       "primeraVez": "2026-09-14T13:00:44.125Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
       "avisadaComoNueva": true
     },
     "Rehabilitación / Ocupacional": {
@@ -639,9 +639,9 @@
     },
     "Turismo En Hotelería Y Eventos Especiales": {
       "calce": "no interesa",
-      "vecesVista": 94,
+      "vecesVista": 95,
       "primeraVez": "2026-10-21T15:00:54.504Z",
-      "ultimaVez": "2026-12-16T13:40:41.360Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
       "avisadaComoNueva": true
     },
     "Gestion De La Produccion": {
@@ -741,7 +741,14 @@
       "primeraVez": "2026-12-08T13:00:51.105Z",
       "ultimaVez": "2026-12-09T12:40:43.988Z",
       "avisadaComoNueva": true
+    },
+    "Diseño Y Construcción De Muebles Y Estructuras": {
+      "calce": "no interesa",
+      "vecesVista": 1,
+      "primeraVez": "2026-12-16T14:00:36.396Z",
+      "ultimaVez": "2026-12-16T14:00:36.396Z",
+      "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-16T13:40:41.360Z"
+  "actualizado": "2026-12-16T14:00:36.396Z"
 }
