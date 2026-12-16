@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T14:00:36.394Z",
-  "totalPais": 16,
+  "generado": "2026-12-16T14:20:56.026Z",
+  "totalPais": 15,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -44,16 +44,6 @@
       "especialidad": "Religión",
       "institucion": "Liceo Academico Llano Los Angeles",
       "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1572723",
-      "regional": "Direc. Regional Educacion Coto",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Independencia (Jimenez)",
-      "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
