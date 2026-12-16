@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T12:00:41.071Z",
+  "generado": "2026-12-16T12:20:37.030Z",
   "totalPais": 54,
   "calzanVT6": 0,
   "advertencias": [],
@@ -76,16 +76,6 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1570880",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Orientador Asistente",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "C.T.P. De Pacayas",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/07/2030"
-    },
-    {
       "vacante": "1571357",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Orientador Asistente",
@@ -94,6 +84,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2028"
+    },
+    {
+      "vacante": "1570880",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Orientador Asistente",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "C.T.P. De Pacayas",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2030"
     },
     {
       "vacante": "1571847",
@@ -196,16 +196,6 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1568182",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Liceo Braulio Carrillo",
-      "lecciones": "11",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1571589",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -226,12 +216,22 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1571861",
+      "vacante": "1571794",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Estudios Sociales/Educación Cívica",
-      "institucion": "Unidad Pedagogica Rafael Hernandez Madriz",
-      "lecciones": "40",
+      "especialidad": "Religión",
+      "institucion": "Liceo De Corralillo",
+      "lecciones": "11",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1568182",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Liceo Braulio Carrillo",
+      "lecciones": "11",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -246,12 +246,12 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1571752",
+      "vacante": "1571861",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Filosofía",
-      "institucion": "Liceo Enrique Guier Saenz",
-      "lecciones": "9",
+      "especialidad": "Estudios Sociales/Educación Cívica",
+      "institucion": "Unidad Pedagogica Rafael Hernandez Madriz",
+      "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -276,12 +276,12 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1571794",
+      "vacante": "1571752",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Liceo De Corralillo",
-      "lecciones": "11",
+      "especialidad": "Filosofía",
+      "institucion": "Liceo Enrique Guier Saenz",
+      "lecciones": "9",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -306,22 +306,22 @@
       "vence": "31/01/2029"
     },
     {
-      "vacante": "1571755",
-      "regional": "Direc. Regional Educacion Cartago",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Educación Para El Hogar",
-      "institucion": "Liceo Enrique Guier Saenz",
-      "lecciones": "42",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1571333",
       "regional": "Direc. Regional Educacion Cartago",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Educación Para El Hogar",
       "institucion": "Liceo San Francisco Agua Cal.",
       "lecciones": "27",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1571755",
+      "regional": "Direc. Regional Educacion Cartago",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Educación Para El Hogar",
+      "institucion": "Liceo Enrique Guier Saenz",
+      "lecciones": "42",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -346,16 +346,6 @@
       "vence": "31/07/2028"
     },
     {
-      "vacante": "1572723",
-      "regional": "Direc. Regional Educacion Coto",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Independencia (Jimenez)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1570816",
       "regional": "Direc. Regional Educacion Coto",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -364,6 +354,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1572723",
+      "regional": "Direc. Regional Educacion Coto",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Independencia (Jimenez)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1563656",
@@ -426,21 +426,21 @@
       "vence": "31/01/2032"
     },
     {
-      "vacante": "1572343",
-      "regional": "Direc. Regional Educacion Occidente",
-      "clasePuesto": "Conserje De Centro Educativo",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "Otilio Ulate Blanco (Zarcero)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
       "vacante": "1571253",
       "regional": "Direc. Regional Educacion Occidente",
       "clasePuesto": "Conserje De Centro Educativo",
       "especialidad": "Sin Especialidad T-I",
       "institucion": "C.T.P Santo Cristo De Esquipulas",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1572343",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Conserje De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "Otilio Ulate Blanco (Zarcero)",
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
