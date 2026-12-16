@@ -1,10 +1,9 @@
 {
-  "generado": "2026-12-16T19:40:33.112Z",
-  "totalPais": 17,
+  "generado": "2026-12-16T20:00:49.516Z",
+  "totalPais": 19,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
-    "Artes Industriales",
     "Ciencias",
     "Diseño Y Construcción De Muebles Y Estructuras",
     "Filosofía",
@@ -12,6 +11,7 @@
     "Labores Varias De Oficina",
     "Matemáticas",
     "Música/Corno Francés",
+    "Música/Trombón",
     "Religión",
     "Sin Especialidad T-I",
     "Sin Especialidad T-Ii"
@@ -27,16 +27,6 @@
       "lecciones": "0",
       "rige": "15/01/2027",
       "vence": "31/01/2032"
-    },
-    {
-      "vacante": "1567880",
-      "regional": "Direc. Regional Educacion Cañas",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Artes Industriales",
-      "institucion": "Liceo Maurilio Alvarado V.",
-      "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     },
     {
       "vacante": "1573316",
@@ -109,6 +99,26 @@
       "vence": "09/04/2027"
     },
     {
+      "vacante": "1574116",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Ulloa (Ulloa)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1574099",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Braulio Morales Cerv.(Heredia)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
+    },
+    {
       "vacante": "1573734",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -165,6 +175,16 @@
       "especialidad": "Matemáticas",
       "institucion": "Liceo Nuevo De Puriscal",
       "lecciones": "13",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1574107",
+      "regional": "Direc. Regional Educacion Puriscal",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Música/Trombón",
+      "institucion": "Escuelas De Musica Puriscal",
+      "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
