@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T16:20:44.012Z",
-  "totalPais": 18,
+  "generado": "2026-12-16T16:41:04.939Z",
+  "totalPais": 19,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -106,6 +106,16 @@
       "especialidad": "Informática Educativa. Informática Para I Y Ii Ciclos",
       "institucion": "Huetar (Cariari)",
       "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1573734",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Inglés",
+      "institucion": "I.P.E.C. De Santo Domingo",
+      "lecciones": "5",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
