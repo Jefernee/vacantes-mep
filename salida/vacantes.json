@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T16:41:04.939Z",
+  "generado": "2026-12-16T17:00:36.599Z",
   "totalPais": 19,
   "calzanVT6": 0,
   "advertencias": [],
@@ -10,7 +10,6 @@
     "Filosofía",
     "Informática Educativa. Informática Para I Y Ii Ciclos",
     "Inglés",
-    "Labores Varias De Oficina",
     "Matemáticas",
     "Religión",
     "Sin Especialidad T-I",
@@ -100,6 +99,26 @@
       "vence": "31/07/2029"
     },
     {
+      "vacante": "1572294",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Orientador Asistente",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Liceo De Cariari",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2029"
+    },
+    {
+      "vacante": "1573777",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Finca Formosa",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "09/04/2027"
+    },
+    {
       "vacante": "1572986",
       "regional": "Direc. Regional Educacion Guapiles",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Enseñanza Preescolar, O, I Y Ii Ciclos ) (G. De E.)",
@@ -128,16 +147,6 @@
       "lecciones": "16",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1571254",
-      "regional": "Direc. Regional Educacion Occidente",
-      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
-      "especialidad": "Labores Varias De Oficina",
-      "institucion": "C.T.P Santo Cristo De Esquipulas",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
     },
     {
       "vacante": "1573098",
@@ -178,16 +187,6 @@
       "lecciones": "0",
       "rige": "09/01/2027",
       "vence": "13/08/2027"
-    },
-    {
-      "vacante": "1572923",
-      "regional": "Direc. Regional Educacion Puriscal",
-      "clasePuesto": "Director De Enseñanza General Básica 4 ( I Y Ii Ciclos)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Dario Flores Hernandez",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "24/08/2027"
     },
     {
       "vacante": "1573597",
