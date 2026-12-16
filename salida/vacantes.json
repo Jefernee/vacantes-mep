@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T19:20:38.820Z",
+  "generado": "2026-12-16T19:40:33.112Z",
   "totalPais": 17,
   "calzanVT6": 0,
   "advertencias": [],
@@ -11,6 +11,7 @@
     "Inglés",
     "Labores Varias De Oficina",
     "Matemáticas",
+    "Música/Corno Francés",
     "Religión",
     "Sin Especialidad T-I",
     "Sin Especialidad T-Ii"
@@ -76,16 +77,6 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "17/03/2027"
-    },
-    {
-      "vacante": "1572896",
-      "regional": "Direc. Regional Educacion Guapiles",
-      "clasePuesto": "Oficial De Seguridad De Servicio Civil 1",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "Pocora (Pocora)",
-      "lecciones": "0",
-      "rige": "17/12/2026",
-      "vence": "31/07/2029"
     },
     {
       "vacante": "1569051",
@@ -174,6 +165,16 @@
       "especialidad": "Matemáticas",
       "institucion": "Liceo Nuevo De Puriscal",
       "lecciones": "13",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1574047",
+      "regional": "Direc. Regional Educacion Puriscal",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Música/Corno Francés",
+      "institucion": "Escuelas De Musica Puriscal",
+      "lecciones": "4",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
