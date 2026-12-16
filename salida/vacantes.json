@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T15:40:39.337Z",
-  "totalPais": 16,
+  "generado": "2026-12-16T16:00:40.041Z",
+  "totalPais": 17,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -10,6 +10,7 @@
     "Informática Educativa. Informática Para I Y Ii Ciclos",
     "Inglés",
     "Labores Varias De Oficina",
+    "Matemáticas",
     "Religión",
     "Sin Especialidad T-I",
     "Sin Especialidad T-Ii",
@@ -166,6 +167,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "24/08/2027"
+    },
+    {
+      "vacante": "1573597",
+      "regional": "Direc. Regional Educacion Puriscal",
+      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
+      "especialidad": "Matemáticas",
+      "institucion": "Liceo Nuevo De Puriscal",
+      "lecciones": "13",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1569699",
