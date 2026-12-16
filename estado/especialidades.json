@@ -2,30 +2,30 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 38718,
+      "vecesVista": 38722,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23566,
+      "vecesVista": 23570,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 7056,
+      "vecesVista": 7057,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4780,
+      "vecesVista": 4781,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -65,9 +65,9 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2621,
+      "vecesVista": 2622,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     },
     "Español": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 8151,
+      "vecesVista": 8153,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -149,9 +149,9 @@
     },
     "Filosofía": {
       "calce": "no interesa",
-      "vecesVista": 2811,
+      "vecesVista": 2812,
       "primeraVez": "2026-09-04T14:42:59.193Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     },
     "Equipos Interdisciplinarios / Orientación": {
@@ -184,9 +184,9 @@
     },
     "Ciencias": {
       "calce": "no interesa",
-      "vecesVista": 1977,
+      "vecesVista": 1978,
       "primeraVez": "2026-09-07T13:00:46.279Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Retardo Mental": {
@@ -366,9 +366,9 @@
     },
     "Artes Industriales": {
       "calce": "no interesa",
-      "vecesVista": 1095,
+      "vecesVista": 1096,
       "primeraVez": "2026-09-14T13:00:44.125Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     },
     "Rehabilitación / Ocupacional": {
@@ -744,11 +744,11 @@
     },
     "Diseño Y Construcción De Muebles Y Estructuras": {
       "calce": "no interesa",
-      "vecesVista": 16,
+      "vecesVista": 17,
       "primeraVez": "2026-12-16T14:00:36.396Z",
-      "ultimaVez": "2026-12-16T19:00:32.202Z",
+      "ultimaVez": "2026-12-16T19:20:38.821Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-16T19:00:32.202Z"
+  "actualizado": "2026-12-16T19:20:38.821Z"
 }
