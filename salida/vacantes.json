@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T18:40:52.431Z",
-  "totalPais": 18,
+  "generado": "2026-12-16T19:00:32.201Z",
+  "totalPais": 17,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -13,8 +13,7 @@
     "Matemáticas",
     "Religión",
     "Sin Especialidad T-I",
-    "Sin Especialidad T-Ii",
-    "Turismo En Hotelería Y Eventos Especiales"
+    "Sin Especialidad T-Ii"
   ],
   "interesantes": [],
   "todas": [
@@ -134,16 +133,6 @@
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Diseño Y Construcción De Muebles Y Estructuras",
       "institucion": "C.T.P. De Hojancha",
-      "lecciones": "16",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1573098",
-      "regional": "Direc. Regional Educacion Occidente",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Turismo En Hotelería Y Eventos Especiales",
-      "institucion": "Lic. Ntra. Sra. De Los Angeles",
       "lecciones": "16",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
