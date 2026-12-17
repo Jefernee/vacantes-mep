@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T21:16:49.004Z",
+  "generado": "2026-12-17T21:20:39.331Z",
   "totalPais": 19,
   "calzanVT6": 0,
   "advertencias": [],
@@ -156,16 +156,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1573444",
-      "regional": "Direc. Regional Educacion Puntarenas",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "San Isidro (San Isidro)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2030"
-    },
-    {
       "vacante": "1573509",
       "regional": "Direc. Regional Educacion Puntarenas",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -174,6 +164,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1573444",
+      "regional": "Direc. Regional Educacion Puntarenas",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "San Isidro (San Isidro)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2030"
     },
     {
       "vacante": "1573494",
