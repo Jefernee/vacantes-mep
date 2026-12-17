@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-17T18:00:35.884Z",
-  "totalPais": 24,
+  "generado": "2026-12-17T18:20:33.984Z",
+  "totalPais": 25,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -8,7 +8,6 @@
     "Español",
     "Estudios Sociales/Educación Cívica",
     "Inglés",
-    "Labores Varias De Oficina",
     "Matemáticas",
     "Música/Corno Francés",
     "Música/Trombón",
@@ -30,6 +29,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1574783",
+      "regional": "Direc. Regional Educacion Grande De Terraba",
+      "clasePuesto": "Auxiliar De Vigilancia De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "Convento (Volcan)",
+      "lecciones": "0",
+      "rige": "18/01/2027",
+      "vence": "31/07/2032"
+    },
+    {
       "vacante": "1574311",
       "regional": "Direc. Regional Educacion Guapiles",
       "clasePuesto": "Conserje De Centro Educativo",
@@ -40,14 +49,14 @@
       "vence": "31/07/2028"
     },
     {
-      "vacante": "1569051",
+      "vacante": "1574779",
       "regional": "Direc. Regional Educacion Guapiles",
-      "clasePuesto": "Oficinista De Servicio Civil 1 (G. De E.)",
-      "especialidad": "Labores Varias De Oficina",
-      "institucion": "Cindea Rio Jimenez",
+      "clasePuesto": "Profesor De Enseñanza Preescolar (G.De E)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Maria Hidalgo Hidalgo",
       "lecciones": "0",
       "rige": "01/02/2027",
-      "vence": "31/01/2031"
+      "vence": "31/01/2032"
     },
     {
       "vacante": "1574595",
@@ -60,16 +69,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1574099",
-      "regional": "Direc. Regional Educacion Heredia",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Braulio Morales Cerv.(Heredia)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2031"
-    },
-    {
       "vacante": "1574116",
       "regional": "Direc. Regional Educacion Heredia",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -78,6 +77,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1574099",
+      "regional": "Direc. Regional Educacion Heredia",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Braulio Morales Cerv.(Heredia)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
     },
     {
       "vacante": "1572533",
@@ -180,16 +189,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1573509",
-      "regional": "Direc. Regional Educacion Puntarenas",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Manuel Mora Valverde",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2031"
-    },
-    {
       "vacante": "1573444",
       "regional": "Direc. Regional Educacion Puntarenas",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -198,6 +197,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2030"
+    },
+    {
+      "vacante": "1573509",
+      "regional": "Direc. Regional Educacion Puntarenas",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Manuel Mora Valverde",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2031"
     },
     {
       "vacante": "1573494",
@@ -240,16 +249,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1572495",
-      "regional": "Direc. Regional Educacion San Jose - Oeste",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Juan Xxiii",
-      "lecciones": "0",
-      "rige": "02/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
       "vacante": "1572111",
       "regional": "Direc. Regional Educacion San Jose - Oeste",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -258,6 +257,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1572495",
+      "regional": "Direc. Regional Educacion San Jose - Oeste",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Juan Xxiii",
+      "lecciones": "0",
+      "rige": "02/02/2027",
+      "vence": "31/01/2032"
     }
   ]
 }
