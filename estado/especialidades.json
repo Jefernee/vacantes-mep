@@ -2,23 +2,23 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 39226,
+      "vecesVista": 39235,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T20:40:37.678Z",
+      "ultimaVez": "2026-12-17T21:00:34.228Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23770,
+      "vecesVista": 23772,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T20:40:37.678Z",
+      "ultimaVez": "2026-12-17T21:00:34.228Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 7169,
+      "vecesVista": 7171,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T20:40:37.678Z",
+      "ultimaVez": "2026-12-17T21:00:34.228Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
@@ -65,16 +65,16 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2689,
+      "vecesVista": 2690,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T20:40:37.678Z",
+      "ultimaVez": "2026-12-17T21:00:34.228Z",
       "avisadaComoNueva": true
     },
     "Español": {
       "calce": "no interesa",
-      "vecesVista": 2846,
+      "vecesVista": 2847,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T20:40:37.678Z",
+      "ultimaVez": "2026-12-17T21:00:34.228Z",
       "avisadaComoNueva": true
     },
     "Física": {
@@ -107,9 +107,9 @@
     },
     "Estudios Sociales/Educación Cívica": {
       "calce": "no interesa",
-      "vecesVista": 3508,
+      "vecesVista": 3509,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T20:40:37.678Z",
+      "ultimaVez": "2026-12-17T21:00:34.228Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Trastornos Emocionales Y De Conducta": {
@@ -513,9 +513,9 @@
     },
     "Agro Industria Con Tecnología Agrícola": {
       "calce": "no interesa",
-      "vecesVista": 105,
+      "vecesVista": 106,
       "primeraVez": "2026-09-29T16:00:43.050Z",
-      "ultimaVez": "2026-12-17T20:40:37.678Z",
+      "ultimaVez": "2026-12-17T21:00:34.228Z",
       "avisadaComoNueva": true
     },
     "Administración Educativa": {
@@ -772,11 +772,11 @@
     },
     "Mecánica De Precisión": {
       "calce": "no interesa",
-      "vecesVista": 2,
+      "vecesVista": 4,
       "primeraVez": "2026-12-17T20:40:37.678Z",
-      "ultimaVez": "2026-12-17T20:40:37.678Z",
+      "ultimaVez": "2026-12-17T21:00:34.228Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-17T20:40:37.678Z"
+  "actualizado": "2026-12-17T21:00:34.228Z"
 }

@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-17T20:40:37.676Z",
-  "totalPais": 20,
+  "generado": "2026-12-17T21:00:34.226Z",
+  "totalPais": 19,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -186,14 +186,14 @@
       "vence": "03/04/2027"
     },
     {
-      "vacante": "1574199",
-      "regional": "Direc. Regional Educacion Puriscal",
-      "clasePuesto": "Director De Enseñanza General Básica 1 ( I Y Ii Ciclos)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Cañales Arriba (Santiago)",
+      "vacante": "1572111",
+      "regional": "Direc. Regional Educacion San Jose - Oeste",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Finca San Juan",
       "lecciones": "0",
-      "rige": "04/01/2027",
-      "vence": "30/01/2030"
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
     },
     {
       "vacante": "1572495",
@@ -204,16 +204,6 @@
       "lecciones": "0",
       "rige": "02/02/2027",
       "vence": "31/01/2032"
-    },
-    {
-      "vacante": "1572111",
-      "regional": "Direc. Regional Educacion San Jose - Oeste",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Finca San Juan",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     }
   ]
 }
