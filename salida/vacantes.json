@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T01:00:37.022Z",
+  "generado": "2026-12-17T01:20:37.060Z",
   "totalPais": 24,
   "calzanVT6": 0,
   "advertencias": [],
@@ -60,16 +60,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1574311",
-      "regional": "Direc. Regional Educacion Guapiles",
-      "clasePuesto": "Conserje De Centro Educativo",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "Col. Noct. De Pococi",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/07/2028"
-    },
-    {
       "vacante": "1571272",
       "regional": "Direc. Regional Educacion Guapiles",
       "clasePuesto": "Conserje De Centro Educativo",
@@ -78,6 +68,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
+    },
+    {
+      "vacante": "1574311",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Conserje De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "Col. Noct. De Pococi",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/07/2028"
     },
     {
       "vacante": "1573015",
