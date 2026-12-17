@@ -2,30 +2,30 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 39082,
+      "vecesVista": 39092,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23726,
+      "vecesVista": 23729,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 7141,
+      "vecesVista": 7143,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
       "calce": "no interesa",
-      "vecesVista": 4826,
+      "vecesVista": 4827,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Audición Y Lenguaje": {
@@ -65,16 +65,16 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2675,
+      "vecesVista": 2676,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Español": {
       "calce": "no interesa",
-      "vecesVista": 2832,
+      "vecesVista": 2833,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Física": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 8235,
+      "vecesVista": 8236,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -107,9 +107,9 @@
     },
     "Estudios Sociales/Educación Cívica": {
       "calce": "no interesa",
-      "vecesVista": 3494,
+      "vecesVista": 3495,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Trastornos Emocionales Y De Conducta": {
@@ -513,9 +513,9 @@
     },
     "Agro Industria Con Tecnología Agrícola": {
       "calce": "no interesa",
-      "vecesVista": 91,
+      "vecesVista": 92,
       "primeraVez": "2026-09-29T16:00:43.050Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Administración Educativa": {
@@ -751,25 +751,25 @@
     },
     "Música/Corno Francés": {
       "calce": "no interesa",
-      "vecesVista": 45,
+      "vecesVista": 46,
       "primeraVez": "2026-12-16T19:40:33.114Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Música/Trombón": {
       "calce": "no interesa",
-      "vecesVista": 44,
+      "vecesVista": 45,
       "primeraVez": "2026-12-16T20:00:49.518Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     },
     "Operaciones En Empresas De Alojamiento": {
       "calce": "no interesa",
-      "vecesVista": 4,
+      "vecesVista": 5,
       "primeraVez": "2026-12-17T15:20:45.077Z",
-      "ultimaVez": "2026-12-17T16:20:37.056Z",
+      "ultimaVez": "2026-12-17T16:40:33.436Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-17T16:20:37.056Z"
+  "actualizado": "2026-12-17T16:40:33.436Z"
 }
