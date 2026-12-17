@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-17T18:41:11.666Z",
-  "totalPais": 25,
+  "generado": "2026-12-17T19:00:33.158Z",
+  "totalPais": 26,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
@@ -149,6 +149,16 @@
       "vence": "31/07/2030"
     },
     {
+      "vacante": "1574851",
+      "regional": "Direc. Regional Educacion Occidente",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Guadalupe (Zarcero)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
+    },
+    {
       "vacante": "1572408",
       "regional": "Direc. Regional Educacion Occidente",
       "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
@@ -189,16 +199,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1573444",
-      "regional": "Direc. Regional Educacion Puntarenas",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "San Isidro (San Isidro)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2030"
-    },
-    {
       "vacante": "1573509",
       "regional": "Direc. Regional Educacion Puntarenas",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -207,6 +207,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1573444",
+      "regional": "Direc. Regional Educacion Puntarenas",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "San Isidro (San Isidro)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2030"
     },
     {
       "vacante": "1573494",
@@ -249,16 +259,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1572495",
-      "regional": "Direc. Regional Educacion San Jose - Oeste",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Juan Xxiii",
-      "lecciones": "0",
-      "rige": "02/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
       "vacante": "1572111",
       "regional": "Direc. Regional Educacion San Jose - Oeste",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -267,6 +267,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1572495",
+      "regional": "Direc. Regional Educacion San Jose - Oeste",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Juan Xxiii",
+      "lecciones": "0",
+      "rige": "02/02/2027",
+      "vence": "31/01/2032"
     }
   ]
 }
