@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T14:21:04.131Z",
+  "generado": "2026-12-17T14:40:33.846Z",
   "totalPais": 24,
   "calzanVT6": 0,
   "advertencias": [],
@@ -220,6 +220,16 @@
       "vence": "31/01/2028"
     },
     {
+      "vacante": "1574107",
+      "regional": "Direc. Regional Educacion Puriscal",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Música/Trombón",
+      "institucion": "Escuelas De Musica Puriscal",
+      "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
       "vacante": "1574047",
       "regional": "Direc. Regional Educacion Puriscal",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
@@ -230,12 +240,12 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1574107",
-      "regional": "Direc. Regional Educacion Puriscal",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Música/Trombón",
-      "institucion": "Escuelas De Musica Puriscal",
-      "lecciones": "40",
+      "vacante": "1572111",
+      "regional": "Direc. Regional Educacion San Jose - Oeste",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Religión",
+      "institucion": "Finca San Juan",
+      "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -248,16 +258,6 @@
       "lecciones": "0",
       "rige": "02/02/2027",
       "vence": "31/01/2032"
-    },
-    {
-      "vacante": "1572111",
-      "regional": "Direc. Regional Educacion San Jose - Oeste",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Finca San Juan",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     }
   ]
 }
