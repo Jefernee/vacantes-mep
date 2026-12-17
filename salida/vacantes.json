@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T12:40:40.056Z",
+  "generado": "2026-12-17T13:00:33.555Z",
   "totalPais": 24,
   "calzanVT6": 0,
   "advertencias": [],
@@ -78,16 +78,6 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2028"
-    },
-    {
-      "vacante": "1573015",
-      "regional": "Direc. Regional Educacion Guapiles",
-      "clasePuesto": "Director De Enseñanza General Básica 4 ( I Y Ii Ciclos)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Huetar (Cariari)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "17/03/2027"
     },
     {
       "vacante": "1569051",
@@ -220,22 +210,22 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1574107",
-      "regional": "Direc. Regional Educacion Puriscal",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Música/Trombón",
-      "institucion": "Escuelas De Musica Puriscal",
-      "lecciones": "40",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1574047",
       "regional": "Direc. Regional Educacion Puriscal",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Música/Corno Francés",
       "institucion": "Escuelas De Musica Puriscal",
       "lecciones": "4",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1574107",
+      "regional": "Direc. Regional Educacion Puriscal",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Música/Trombón",
+      "institucion": "Escuelas De Musica Puriscal",
+      "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
@@ -248,6 +238,16 @@
       "lecciones": "0",
       "rige": "10/12/2026",
       "vence": "31/07/2031"
+    },
+    {
+      "vacante": "1572495",
+      "regional": "Direc. Regional Educacion San Jose - Oeste",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "Juan Xxiii",
+      "lecciones": "0",
+      "rige": "02/02/2027",
+      "vence": "31/01/2032"
     },
     {
       "vacante": "1572111",
