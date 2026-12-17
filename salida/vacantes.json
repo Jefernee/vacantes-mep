@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T02:40:47.716Z",
+  "generado": "2026-12-17T03:00:57.004Z",
   "totalPais": 24,
   "calzanVT6": 0,
   "advertencias": [],
@@ -60,16 +60,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1571272",
-      "regional": "Direc. Regional Educacion Guapiles",
-      "clasePuesto": "Conserje De Centro Educativo",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "San Rafael (Guapiles)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2032"
-    },
-    {
       "vacante": "1574311",
       "regional": "Direc. Regional Educacion Guapiles",
       "clasePuesto": "Conserje De Centro Educativo",
@@ -78,6 +68,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/07/2028"
+    },
+    {
+      "vacante": "1571272",
+      "regional": "Direc. Regional Educacion Guapiles",
+      "clasePuesto": "Conserje De Centro Educativo",
+      "especialidad": "Sin Especialidad T-I",
+      "institucion": "San Rafael (Guapiles)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2032"
     },
     {
       "vacante": "1573015",
@@ -220,22 +220,22 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1574047",
-      "regional": "Direc. Regional Educacion Puriscal",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Música/Corno Francés",
-      "institucion": "Escuelas De Musica Puriscal",
-      "lecciones": "4",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1574107",
       "regional": "Direc. Regional Educacion Puriscal",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Música/Trombón",
       "institucion": "Escuelas De Musica Puriscal",
       "lecciones": "40",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1574047",
+      "regional": "Direc. Regional Educacion Puriscal",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Música/Corno Francés",
+      "institucion": "Escuelas De Musica Puriscal",
+      "lecciones": "4",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
