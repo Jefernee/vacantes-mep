@@ -1,10 +1,9 @@
 {
-  "generado": "2026-12-17T21:40:32.430Z",
-  "totalPais": 18,
+  "generado": "2026-12-17T22:00:36.883Z",
+  "totalPais": 15,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
-    "Agro Industria Con Tecnología Agrícola",
     "Español",
     "Estudios Sociales/Educación Cívica",
     "Matemáticas",
@@ -15,26 +14,6 @@
   ],
   "interesantes": [],
   "todas": [
-    {
-      "vacante": "1574317",
-      "regional": "Direc. Regional Educacion Desamparados",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Agro Industria Con Tecnología Agrícola",
-      "institucion": "Liceo De Frailes",
-      "lecciones": "10",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1574311",
-      "regional": "Direc. Regional Educacion Guapiles",
-      "clasePuesto": "Conserje De Centro Educativo",
-      "especialidad": "Sin Especialidad T-I",
-      "institucion": "Col. Noct. De Pococi",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/07/2028"
-    },
     {
       "vacante": "1574779",
       "regional": "Direc. Regional Educacion Guapiles",
@@ -146,16 +125,6 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1573444",
-      "regional": "Direc. Regional Educacion Puntarenas",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "San Isidro (San Isidro)",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2030"
-    },
-    {
       "vacante": "1573509",
       "regional": "Direc. Regional Educacion Puntarenas",
       "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
@@ -164,6 +133,16 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2031"
+    },
+    {
+      "vacante": "1573444",
+      "regional": "Direc. Regional Educacion Puntarenas",
+      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
+      "especialidad": "Sin Especialidad T-Ii",
+      "institucion": "San Isidro (San Isidro)",
+      "lecciones": "0",
+      "rige": "01/02/2027",
+      "vence": "31/01/2030"
     },
     {
       "vacante": "1573494",
@@ -184,16 +163,6 @@
       "lecciones": "0",
       "rige": "02/02/2027",
       "vence": "31/01/2032"
-    },
-    {
-      "vacante": "1572111",
-      "regional": "Direc. Regional Educacion San Jose - Oeste",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Finca San Juan",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     }
   ]
 }
