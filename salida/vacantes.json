@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T03:40:52.103Z",
+  "generado": "2026-12-17T04:42:32.581Z",
   "totalPais": 24,
   "calzanVT6": 0,
   "advertencias": [],
@@ -220,22 +220,22 @@
       "vence": "31/01/2028"
     },
     {
-      "vacante": "1574107",
-      "regional": "Direc. Regional Educacion Puriscal",
-      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
-      "especialidad": "Música/Trombón",
-      "institucion": "Escuelas De Musica Puriscal",
-      "lecciones": "40",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
       "vacante": "1574047",
       "regional": "Direc. Regional Educacion Puriscal",
       "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
       "especialidad": "Música/Corno Francés",
       "institucion": "Escuelas De Musica Puriscal",
       "lecciones": "4",
+      "rige": "01/02/2027",
+      "vence": "31/01/2028"
+    },
+    {
+      "vacante": "1574107",
+      "regional": "Direc. Regional Educacion Puriscal",
+      "clasePuesto": "Profesor De Enseñanza Técnico Profesional (Iii Y Iv Ciclos, Enseñanza Especial Y Escuela Laboratorio) (G. De E.)",
+      "especialidad": "Música/Trombón",
+      "institucion": "Escuelas De Musica Puriscal",
+      "lecciones": "40",
       "rige": "01/02/2027",
       "vence": "31/01/2028"
     },
