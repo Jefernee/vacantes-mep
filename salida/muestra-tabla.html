@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="es-CR"><head>
+<!DOCTYPE html><html lang="en"><head>
     <meta charset="utf-8">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -6,10 +6,6 @@
     <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&amp;display=swap" rel="stylesheet">
     
     <script src="/formulario/js/sienna.min.js"></script>
-    <script src="/formulario/js/polyfills.umd.js"></script>
-    <script src="/formulario/js/purify.js"></script>
-    <script src="/formulario/js/html2canvas.min.js"></script>
-    <script src="/formulario/js/jspdf.umd.min.js"></script>
     <script src="/formulario/js/utilidades.js"></script>
     
     <link href="_content/MudBlazor/MudBlazor.min.css" rel="stylesheet">
@@ -114,7 +110,7 @@ html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
 --mud-palette-table-hover: rgba(0,0,0,0.0392156862745098);
 --mud-palette-divider: rgba(224,224,224,1);
 --mud-palette-divider-rgb: 224,224,224;
---mud-palette-divider-light: rgba(0,0,0,0.8);
+--mud-palette-divider-light: rgba(0,0,0,0.058823529411764705);
 --mud-palette-skeleton: rgba(0,0,0,0.10980392156862745);
 --mud-palette-gray-default: #9E9E9E;
 --mud-palette-gray-light: #e8e8e8;
@@ -254,7 +250,7 @@ html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
 </style>
 <!--!-->
 <!--!--><!--!--><!--!--><!--!-->
-<!--!--><div id="mud-snackbar-container" class="mud-snackbar-location-top-right"></div><!--!-->
+<!--!--><div role="status" aria-atomic="false" id="mud-snackbar-container" class="mud-snackbar-location-top-right"></div><!--!-->
 <!--!--><div class="mud-popover-provider"><!--!--><!--!--></div><!--!-->
 
 <!--!--><div class="mud-layout" style=""><!--!--><!--!--><!--!--><style b-hplu6kdnij="">
@@ -286,20 +282,21 @@ html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
 
 <!--!--><!--!--><!--!-->
 
-<!--!--><header class="mud-appbar mud-elevation-0 mud-theme-primary" style="max-height:100px;"><!--!--><div role="toolbar" class="mud-toolbar mud-toolbar-gutters mud-toolbar-appbar"><!--!--><img alt="Logo Ministerio de Educación" src="images/meplogoOscuro.png" class="mud-image object-fill object-center rounded-lg ma-4" style="max-width:25%;"><!--!-->
+<!--!--><header class="mud-appbar mud-elevation-0 mud-theme-primary" style="max-height:100px;"><!--!--><div role="toolbar" class="mud-toolbar mud-toolbar-gutters mud-toolbar-appbar"><!--!--><img alt="Logo Ministerio de Educación" src="imagenes/meplogoOscuro.png" class="mud-image object-fill object-center rounded-lg ma-4" style="max-width:10%;"><!--!-->
    
     <!--!--><!--!--><h6 tabindex="0" aria-label="Vacantes Disponibles Ministerio de Educación Pública" class="mud-typography mud-typography-h6"><!--!--> Vacantes Disponibles Ministerio de Educación Pública</h6></div></header><!--!-->
 <!--!--><div class="mud-main-content flex-grow-1 pa-8"><!--!--><!--!--><div class="mud-paper mud-elevation-0 mud-card" style=""><!--!--><!--!--><div class="mud-card-content mud-card-content-padding"><!--!--><!--!--><div class="mud-grid mud-grid-spacing-xs-6 justify-start pa-4"><!--!--><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12"><!--!--><h6 tabindex="-1" class="mud-typography mud-typography-h6">Busqueda de Vacantes</h6><!--!-->
-                    <!--!--><div class="mud-alert mud-alert-text-warning mud-elevation-0 my-2" style="text-align: justify;"><div class="mud-alert-position justify-start"><div class="mud-alert-message"><!--!--><strong b-hplu6kdnij="">NOTA: </strong> <br b-hplu6kdnij="">
-                        *Se solicita a las personas oferentes verificar la ubicación de la institución y su disponibilidad real antes de postularse. En caso de aceptar la vacante, deberán presentar oportunamente la documentación requerida y evitar desistimientos posteriores, en observancia del interés superior de la persona menor de edad, conforme al artículo 5 del Código de la Niñez y la Adolescencia.<br b-hplu6kdnij=""><br b-hplu6kdnij="">
-                        *Las Direcciones Regionales de Educación o Dependencias no visibles corresponden a aquellas en las que no se registran vacantes disponibles</div></div></div></div><!--!-->
+                    <!--!--><div align="Justify" class="mud-alert mud-alert-text-warning mud-elevation-0 my-2"><div class="mud-alert-position justify-start"><div class="mud-alert-message"><!--!--><strong b-hplu6kdnij="">NOTA: </strong> <br b-hplu6kdnij="">
+                        *Se solicita a las personas oferentes verificar la ubicación de la institución y su disponibilidad real e inmediata antes de postularse. En caso de aceptar la vacante, deberán presentar oportunamente la documentación requerida y evitar desistimientos posteriores, en observancia del interés superior de la persona menor de edad, conforme al artículo 5 del Código de la Niñez y la Adolescencia
+                        *Las Direcciones Regionales de Educación o Dependencias no visibles corresponden a aquellas en las que no se registran vacantes disponibles.
+                        </div></div></div></div><!--!-->
                     <!--!--><div class="mud-grid-item mud-grid-item-xs-12 mud-grid-item-sm-12 mud-grid-item-md-12"><!--!--><p class="mud-typography mud-typography-body1 mud-typography-align-left"><!--!--><b b-hplu6kdnij="">Dirección Regional</b></p><!--!-->
 
                     <select id="regionalSelect" class="custom-mud-select" aria-label="Dirección Regional" required="" b-hplu6kdnij=""><option value="" b-hplu6kdnij=""><!--!-->Seleccione una Dirección Regional</option><option value="35" b-hplu6kdnij="" selected="">Administracion De Recursos Humanos</option><option value="44" b-hplu6kdnij="">Administracion Regional Del Sist. Educ.</option><option value="57" b-hplu6kdnij=""> Regional Educación Cartago</option><option value="68" b-hplu6kdnij=""> Regional Educación Central Del Pacífico</option><option value="51" b-hplu6kdnij=""> Regional Educación Desamparados</option></select></div></div><!--!-->
 
             <!--!--><!--!--> 
 
-<div aria-label="Vacantes disponibles" role="table" class="mud-table mud-sm-table mud-table-hover mud-table-bordered mud-table-striped mud-elevation-1"><!--!--><div id="mudtable_wpbk1nn4" class="mud-table-container " style=" "><table class="mud-table-root"><thead class="mud-table-head table-head-bordered"><!--!--><tr class="mud-table-row"><!--!--><th scope="col" class="mud-table-cell" role="columnheader">Vacante</th><!--!-->
+<div aria-label="Vacantes disponibles" role="table" class="mud-table mud-sm-table mud-table-hover mud-table-bordered mud-table-striped mud-elevation-1"><!--!--><div id="mudtable_4neske5h" class="mud-table-container " style=" "><table class="mud-table-root"><thead class="mud-table-head table-head-bordered"><!--!--><tr class="mud-table-row"><!--!--><th scope="col" class="mud-table-cell" role="columnheader">Vacante</th><!--!-->
                     <!--!--><th scope="col" class="mud-table-cell" role="columnheader"><!--!-->Dirección Regional</th><!--!-->
                     <!--!--><th scope="col" class="mud-table-cell" role="columnheader">Clase de Puesto</th><!--!-->
                     <!--!--><th scope="col" class="mud-table-cell" role="columnheader">Especialidad</th><!--!-->
@@ -307,7 +304,7 @@ html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
                     <!--!--><th scope="col" class="mud-table-cell" role="columnheader">Lecciones</th><!--!-->
                     <!--!--><th scope="col" class="mud-table-cell" role="columnheader">Rige</th><!--!-->
                     <!--!--><th scope="col" class="mud-table-cell" role="columnheader">Vence</th><!--!-->
-                    <!--!--><th scope="col" class="mud-table-cell" role="Acción"></th></tr></thead><tbody class="mud-table-body"><!--!--><!--!--><tr id="mudtable_wpbk1nn4_row_0" class="mud-table-row" style="" aria-disabled="false"><!--!--><td data-label="Vacante" class="mud-table-cell" role="cell" tabindex="2" aria-label="1488223">1488223</td><!--!-->
+                    <!--!--><th scope="col" class="mud-table-cell" role="Acción"></th></tr></thead><tbody class="mud-table-body"><!--!--><!--!--><tr id="mudtable_4neske5h_row_0" class="mud-table-row" style="" aria-disabled="false"><!--!--><td data-label="Vacante" class="mud-table-cell" role="cell" tabindex="2" aria-label="1488223">1488223</td><!--!-->
                     <!--!--><td data-label="Dirección Regional" class="mud-table-cell" role="cell" tabindex="3" aria-label="ADMINISTRACION DE RECURSOS HUMANOS">Administracion De Recursos Humanos</td><!--!-->
                     <!--!--><td data-label="Clase de Puesto" class="mud-table-cell" role="cell" tabindex="4" aria-label="Profesional de Servicio Civil 3 (G.de E.)                                                                                                             ">Profesional De Servicio Civil 3 (G.De E.)                                                                                                             </td><!--!-->
                     <!--!--><td data-label="Especialidad" class="mud-table-cell" role="cell" tabindex="5" aria-label="Derecho">Derecho</td><!--!-->
@@ -315,9 +312,9 @@ html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
                     <!--!--><td data-label="Lecciones" class="mud-table-cell" role="cell" tabindex="7" aria-label="0">0</td><!--!-->
                     <!--!--><td data-label="Rige" class="mud-table-cell" role="cell" tabindex="8" aria-label="04/01/2027">04/01/2027</td><!--!-->
                     <!--!--><td data-label="Vence" class="mud-table-cell" role="cell" tabindex="9" aria-label="03/07/2028">03/07/2028</td><!--!-->
-                    <!--!--><td class="mud-table-cell" role="cell"><!--!--><button class="mud-button-root mud-button mud-button-filled mud-button-filled-primary mud-button-filled-size-small mud-width-full mud-ripple" tabindex="10" aria-label="Aplicar a la vacante" type="button" _bl_ad44e925-b679-4e26-a0b0-e30ab03af88f=""><span class="mud-button-label">Aplicar</span></button></td><!--!-->
+                    <!--!--><td class="mud-table-cell" role="cell"><!--!--><button class="mud-button-root mud-button mud-button-filled mud-button-filled-primary mud-button-filled-size-small mud-width-full mud-ripple" tabindex="10" aria-label="Aplicar a la vacante" type="button" _bl_e3ad8a02-c92d-4291-ac29-936f078203bf=""><span class="mud-button-label">Aplicar</span></button></td><!--!-->
                     <!--!--><td class="mud-table-cell  d-none">55</td><!--!--> 
-                    <!--!--><td class="mud-table-cell  d-none">11731</td></tr></tbody></table></div><div class="mud-table-pagination"><div class="d-flex flex-column align-center" b-hplu6kdnij=""><!--!--><ul aria-label="paginado" class="mud-pagination mud-pagination-filled mud-pagination-medium pa-4"><li class="mud-pagination-item"><!--!--><button class="mud-button-root mud-icon-button mud-button mud-button-filled mud-button-filled-default mud-button-filled-size-medium mud-ripple" aria-label="Página anterior" type="button" disabled="" _bl_c50f1a9e-e7b6-46bc-a97c-1e6a32fb67a1=""><span class="mud-icon-button-label"><!--!--><svg class="mud-icon-root mud-svg-icon mud-icon-size-medium" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><!--!--><path d="M0 0h24v24H0z" fill="none"></path><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"></path></svg></span></button></li><li class="mud-pagination-item mud-pagination-item-selected"><!--!--><button class="mud-button-root mud-button mud-button-filled mud-button-filled-primary mud-button-filled-size-medium" aria-current="page" aria-label="Página actual 1" type="button" _bl_ff2e124b-4daa-4deb-ae8a-048b7ff67101=""><span class="mud-button-label">1</span></button></li><li class="mud-pagination-item"><!--!--><button class="mud-button-root mud-icon-button mud-button mud-button-filled mud-button-filled-default mud-button-filled-size-medium mud-ripple" aria-label="Siguiente página" type="button" disabled="" _bl_92822d60-f2e2-4a02-aa4c-7d836415805b=""><span class="mud-icon-button-label"><!--!--><svg class="mud-icon-root mud-svg-icon mud-icon-size-medium" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><!--!--><path d="M0 0h24v24H0z" fill="none"></path><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path></svg></span></button></li></ul></div></div></div></div></div></div></div>
+                    <!--!--><td class="mud-table-cell  d-none">11731</td></tr></tbody></table></div><div class="mud-table-pagination"><div class="d-flex flex-column align-center" b-hplu6kdnij=""><!--!--><ul aria-label="paginado" class="mud-pagination mud-pagination-filled mud-pagination-medium pa-4"><li class="mud-pagination-item"><!--!--><button class="mud-button-root mud-icon-button mud-button mud-button-filled mud-button-filled-default mud-button-filled-size-medium mud-ripple" aria-label="Página anterior" type="button" disabled="" _bl_9a4195c7-afa9-4944-86ac-8987cb052e48=""><span class="mud-icon-button-label"><!--!--><svg class="mud-icon-root mud-svg-icon mud-icon-size-medium" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><!--!--><path d="M0 0h24v24H0z" fill="none"></path><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"></path></svg></span></button></li><li class="mud-pagination-item mud-pagination-item-selected"><!--!--><button class="mud-button-root mud-button mud-button-filled mud-button-filled-primary mud-button-filled-size-medium" aria-current="page" aria-label="Página actual 1" type="button" _bl_f2e08948-1b8b-433a-8914-cb68dc0ba069=""><span class="mud-button-label">1</span></button></li><li class="mud-pagination-item"><!--!--><button class="mud-button-root mud-icon-button mud-button mud-button-filled mud-button-filled-default mud-button-filled-size-medium mud-ripple" aria-label="Siguiente página" type="button" disabled="" _bl_127d5b28-c1f9-433d-a947-1ba9f6684933=""><span class="mud-icon-button-label"><!--!--><svg class="mud-icon-root mud-svg-icon mud-icon-size-medium" focusable="false" viewBox="0 0 24 24" aria-hidden="true" role="img"><!--!--><path d="M0 0h24v24H0z" fill="none"></path><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path></svg></span></button></li></ul></div></div></div></div></div></div></div>
 
     <div id="blazor-error-ui">
         
@@ -328,7 +325,7 @@ html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
         <a class="dismiss" data-asw-org-font-size="16" style="font-size: 16px;">🗙</a>
     </div>
     <script src="_framework/blazor.server.js"></script>
-    <script src="_content/MudBlazor/MudBlazor.min.js?v=9.11.0"></script>
+    <script src="_content/MudBlazor/MudBlazor.min.js?v=9.8.0"></script>
     
     <script type="text/javascript">
             function ExportarPDF(base64, nombre, tipo)
@@ -341,6 +338,6 @@ html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
 
         }
     </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6becef53974f42f',t:'MTc5NzYwMzYyOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6becef53974f42f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6beec264dae4cbc',t:'MTc5NzYwNDgyNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6beec264dae4cbc',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; visibility: hidden;"></iframe>
 
-<div class="asw-container"><div class="asw-widget"><a href="https://accessibility-widget.pages.dev" target="_blank" class="asw-menu-btn" title="Abrir menú de accesibilidad" role="button" aria-expanded="false" aria-label="Open Accessibility Menu" data-translate="Open Accessibility Menu" style="--asw-bottom: var(--asw-off-y); --asw-right: var(--asw-off-x); --asw-left: auto; --asw-off-x: 20px; --asw-off-y: 20px;"><svg xmlns="http://www.w3.org/2000/svg" style="fill:white;" viewBox="0 0 24 24" width="30px" height="30px"><path d="M0 0h24v24H0V0z" fill="none"></path><path d="M20.5 6c-2.61.7-5.67 1-8.5 1s-5.89-.3-8.5-1L3 8c1.86.5 4 .83 6 1v13h2v-6h2v6h2V9c2-.17 4.14-.5 6-1l-.5-2zM12 6c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"></path></svg></a></div></div></body></html>
+<div class="asw-container"><div class="asw-widget"><a href="https://accessibility-widget.pages.dev" target="_blank" class="asw-menu-btn" title="Open Accessibility Menu" role="button" aria-expanded="false" aria-label="Open Accessibility Menu" data-translate="Open Accessibility Menu" style="--asw-bottom: var(--asw-off-y); --asw-right: var(--asw-off-x); --asw-left: auto; --asw-off-x: 20px; --asw-off-y: 20px;"><svg xmlns="http://www.w3.org/2000/svg" style="fill:white;" viewBox="0 0 24 24" width="30px" height="30px"><path d="M0 0h24v24H0V0z" fill="none"></path><path d="M20.5 6c-2.61.7-5.67 1-8.5 1s-5.89-.3-8.5-1L3 8c1.86.5 4 .83 6 1v13h2v-6h2v6h2V9c2-.17 4.14-.5 6-1l-.5-2zM12 6c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"></path></svg></a></div></div></body></html>
