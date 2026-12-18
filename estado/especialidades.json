@@ -2,23 +2,23 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 39349,
+      "vecesVista": 39357,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T01:21:15.652Z",
+      "ultimaVez": "2026-12-18T01:40:50.122Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23789,
+      "vecesVista": 23790,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T01:21:15.652Z",
+      "ultimaVez": "2026-12-18T01:40:50.122Z",
       "avisadaComoNueva": true
     },
     "Religión": {
       "calce": "no interesa",
-      "vecesVista": 7188,
+      "vecesVista": 7189,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T01:21:15.652Z",
+      "ultimaVez": "2026-12-18T01:40:50.122Z",
       "avisadaComoNueva": true
     },
     "Labores Varias De Oficina": {
@@ -65,16 +65,16 @@
     },
     "Matemáticas": {
       "calce": "no interesa",
-      "vecesVista": 2704,
+      "vecesVista": 2705,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T01:21:15.652Z",
+      "ultimaVez": "2026-12-18T01:40:50.122Z",
       "avisadaComoNueva": true
     },
     "Español": {
       "calce": "no interesa",
-      "vecesVista": 2861,
+      "vecesVista": 2862,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T01:21:15.652Z",
+      "ultimaVez": "2026-12-18T01:40:50.122Z",
       "avisadaComoNueva": true
     },
     "Física": {
@@ -107,9 +107,9 @@
     },
     "Estudios Sociales/Educación Cívica": {
       "calce": "no interesa",
-      "vecesVista": 3523,
+      "vecesVista": 3524,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T01:21:15.652Z",
+      "ultimaVez": "2026-12-18T01:40:50.122Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Trastornos Emocionales Y De Conducta": {
@@ -772,11 +772,11 @@
     },
     "Mecánica De Precisión": {
       "calce": "no interesa",
-      "vecesVista": 32,
+      "vecesVista": 34,
       "primeraVez": "2026-12-17T20:40:37.678Z",
-      "ultimaVez": "2026-12-18T01:21:15.652Z",
+      "ultimaVez": "2026-12-18T01:40:50.122Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-18T01:21:15.652Z"
+  "actualizado": "2026-12-18T01:40:50.122Z"
 }
