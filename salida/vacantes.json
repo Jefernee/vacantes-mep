@@ -1,14 +1,12 @@
 {
-  "generado": "2026-12-18T12:40:58.235Z",
-  "totalPais": 15,
+  "generado": "2026-12-18T13:00:34.048Z",
+  "totalPais": 12,
   "calzanVT6": 0,
   "advertencias": [],
   "especialidadesVistas": [
     "Español",
     "Estudios Sociales/Educación Cívica",
-    "Matemáticas",
     "Mecánica De Precisión",
-    "Religión",
     "Sin Especialidad T-I",
     "Sin Especialidad T-Ii"
   ],
@@ -23,26 +21,6 @@
       "lecciones": "0",
       "rige": "01/02/2027",
       "vence": "31/01/2032"
-    },
-    {
-      "vacante": "1572533",
-      "regional": "Direc. Regional Educacion Limon",
-      "clasePuesto": "Profesor De Enseñanza Media (G. De E.)",
-      "especialidad": "Matemáticas",
-      "institucion": "Liceo De Venecia",
-      "lecciones": "8",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
-    },
-    {
-      "vacante": "1572205",
-      "regional": "Direc. Regional Educacion Los Santos",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Religión",
-      "institucion": "Repulica De Bolivia",
-      "lecciones": "0",
-      "rige": "01/02/2027",
-      "vence": "31/01/2028"
     },
     {
       "vacante": "1572686",
@@ -153,16 +131,6 @@
       "lecciones": "44",
       "rige": "01/02/2027",
       "vence": "03/04/2027"
-    },
-    {
-      "vacante": "1572495",
-      "regional": "Direc. Regional Educacion San Jose - Oeste",
-      "clasePuesto": "Profesor De Enseñanza General Básica 1 ( I Y Ii Ciclos) ( G. De E.)",
-      "especialidad": "Sin Especialidad T-Ii",
-      "institucion": "Juan Xxiii",
-      "lecciones": "0",
-      "rige": "02/02/2027",
-      "vence": "31/01/2032"
     }
   ]
 }
