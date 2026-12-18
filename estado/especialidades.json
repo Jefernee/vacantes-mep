@@ -2,16 +2,16 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 39513,
+      "vecesVista": 39518,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T16:40:35.052Z",
+      "ultimaVez": "2026-12-18T17:01:01.983Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 23824,
+      "vecesVista": 23828,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T16:40:35.052Z",
+      "ultimaVez": "2026-12-18T17:01:01.983Z",
       "avisadaComoNueva": true
     },
     "Religión": {
@@ -51,9 +51,9 @@
     },
     "Artes Plásticas/Artes Plásticas": {
       "calce": "no interesa",
-      "vecesVista": 1178,
+      "vecesVista": 1179,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T16:40:35.052Z",
+      "ultimaVez": "2026-12-18T17:01:01.983Z",
       "avisadaComoNueva": true
     },
     "Educación Física": {
@@ -93,9 +93,9 @@
     },
     "Inglés": {
       "calce": "no interesa",
-      "vecesVista": 8250,
+      "vecesVista": 8251,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-18T16:40:35.052Z",
+      "ultimaVez": "2026-12-18T17:01:01.983Z",
       "avisadaComoNueva": true
     },
     "Música/Música": {
@@ -765,18 +765,18 @@
     },
     "Operaciones En Empresas De Alojamiento": {
       "calce": "no interesa",
-      "vecesVista": 19,
+      "vecesVista": 20,
       "primeraVez": "2026-12-17T15:20:45.077Z",
-      "ultimaVez": "2026-12-18T16:40:35.052Z",
+      "ultimaVez": "2026-12-18T17:01:01.983Z",
       "avisadaComoNueva": true
     },
     "Mecánica De Precisión": {
       "calce": "no interesa",
-      "vecesVista": 78,
+      "vecesVista": 80,
       "primeraVez": "2026-12-17T20:40:37.678Z",
-      "ultimaVez": "2026-12-18T16:40:35.052Z",
+      "ultimaVez": "2026-12-18T17:01:01.983Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-18T16:40:35.052Z"
+  "actualizado": "2026-12-18T17:01:01.983Z"
 }
