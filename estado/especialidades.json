@@ -2,16 +2,16 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 40480,
+      "vecesVista": 40481,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-21T20:01:39.840Z",
+      "ultimaVez": "2026-12-21T20:20:28.532Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 24465,
+      "vecesVista": 24466,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-21T20:01:39.840Z",
+      "ultimaVez": "2026-12-21T20:20:28.532Z",
       "avisadaComoNueva": true
     },
     "Religión": {
@@ -191,9 +191,9 @@
     },
     "Enseñanza Especial . Retardo Mental": {
       "calce": "no interesa",
-      "vecesVista": 2148,
+      "vecesVista": 2149,
       "primeraVez": "2026-09-07T14:53:06.317Z",
-      "ultimaVez": "2026-12-21T20:01:39.840Z",
+      "ultimaVez": "2026-12-21T20:20:28.532Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Problemas De Aprendizaje": {
@@ -772,11 +772,11 @@
     },
     "Mecánica De Precisión": {
       "calce": "no interesa",
-      "vecesVista": 418,
+      "vecesVista": 420,
       "primeraVez": "2026-12-17T20:40:37.678Z",
-      "ultimaVez": "2026-12-21T20:01:39.840Z",
+      "ultimaVez": "2026-12-21T20:20:28.532Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-21T20:01:39.840Z"
+  "actualizado": "2026-12-21T20:20:28.532Z"
 }
