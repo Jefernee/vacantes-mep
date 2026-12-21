@@ -2,16 +2,16 @@
   "especialidades": {
     "Sin Especialidad T-Ii": {
       "calce": "no interesa",
-      "vecesVista": 40469,
+      "vecesVista": 40472,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-21T17:40:32.102Z",
+      "ultimaVez": "2026-12-21T18:00:33.673Z",
       "avisadaComoNueva": true
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 24458,
+      "vecesVista": 24459,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-21T17:40:32.102Z",
+      "ultimaVez": "2026-12-21T18:00:33.673Z",
       "avisadaComoNueva": true
     },
     "Religión": {
@@ -170,9 +170,9 @@
     },
     "Francés": {
       "calce": "no interesa",
-      "vecesVista": 2014,
+      "vecesVista": 2015,
       "primeraVez": "2026-09-04T18:00:41.540Z",
-      "ultimaVez": "2026-12-21T17:40:32.102Z",
+      "ultimaVez": "2026-12-21T18:00:33.673Z",
       "avisadaComoNueva": true
     },
     "Turismo Rural": {
@@ -191,9 +191,9 @@
     },
     "Enseñanza Especial . Retardo Mental": {
       "calce": "no interesa",
-      "vecesVista": 2141,
+      "vecesVista": 2142,
       "primeraVez": "2026-09-07T14:53:06.317Z",
-      "ultimaVez": "2026-12-21T17:40:32.102Z",
+      "ultimaVez": "2026-12-21T18:00:33.673Z",
       "avisadaComoNueva": true
     },
     "Enseñanza Especial . Problemas De Aprendizaje": {
@@ -688,9 +688,9 @@
     },
     "Evaluación": {
       "calce": "no interesa",
-      "vecesVista": 261,
+      "vecesVista": 262,
       "primeraVez": "2026-11-11T17:00:33.437Z",
-      "ultimaVez": "2026-12-21T17:40:32.102Z",
+      "ultimaVez": "2026-12-21T18:00:33.673Z",
       "avisadaComoNueva": true
     },
     "Refrigeración Y Aire Acondicionado": {
@@ -772,11 +772,11 @@
     },
     "Mecánica De Precisión": {
       "calce": "no interesa",
-      "vecesVista": 404,
+      "vecesVista": 406,
       "primeraVez": "2026-12-17T20:40:37.678Z",
-      "ultimaVez": "2026-12-21T17:40:32.102Z",
+      "ultimaVez": "2026-12-21T18:00:33.673Z",
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-21T17:40:32.102Z"
+  "actualizado": "2026-12-21T18:00:33.673Z"
 }
