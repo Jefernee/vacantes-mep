@@ -9,9 +9,9 @@
     },
     "Sin Especialidad T-I": {
       "calce": "no interesa",
-      "vecesVista": 25000,
+      "vecesVista": 25001,
       "primeraVez": "2026-09-03T22:15:22.538Z",
-      "ultimaVez": "2026-12-30T18:20:34.578Z",
+      "ultimaVez": "2026-12-30T18:40:31.703Z",
       "avisadaComoNueva": true
     },
     "Religión": {
@@ -778,5 +778,5 @@
       "avisadaComoNueva": true
     }
   },
-  "actualizado": "2026-12-30T18:20:34.578Z"
+  "actualizado": "2026-12-30T18:40:31.703Z"
 }
